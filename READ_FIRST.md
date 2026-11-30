@@ -1,6 +1,8 @@
 # 从这里读：AI 娘资料包
 
-更新：2026-11-30。查昵称、对话习惯和互动，先看[社区印象](COMMUNITY_IMPRESSIONS.md)；要画指定形象，先选[作者分支总表](research/2026-11-22/COMMUNITY_BRANCHES.md)、[11 月 30 日新增分支](research/2026-11-30/COMMUNITY_BRANCHES.md)或[人物参考](characters/README.md)。如要画 ZipZipPipe 的 Gemini 4，再进入 [Argon、Carbon、Hydrogen 专项](characters/gemini.md#zipzippipe-的-gemini-4-新设计)。
+更新：2026-11-30。查昵称、对话习惯和互动，先看[社区印象](COMMUNITY_IMPRESSIONS.md)；要画指定形象，先选[11 月 30 日官方采用与独立作者分支](research/2026-11-30/COMMUNITY_BRANCHES.md)、[此前作者分支总表](research/2026-11-22/COMMUNITY_BRANCHES.md)或[人物参考](characters/README.md)。如要画 ZipZipPipe 的 Gemini 4，再进入 [Argon、Carbon、Hydrogen 专项](characters/gemini.md#zipzippipe-的-gemini-4-新设计)。
+
+**11 月 30 日新增重点：** 千问官方账号采用“千问大小姐”；甶丶 `ai-chan-designs` 扩展原创主库与社区角色二创区；Culaccino 发布九角色独立设计；GLM“尾巴装一切”形成可追溯的跨作者二创母题。完整入口为[来源台账](research/2026-11-30/SOURCE_LEDGER.md)、[社区分支补充](research/2026-11-30/COMMUNITY_BRANCHES.md)与[GLM 专题证据链](research/2026-11-30/GLM_TAIL_MEME.md)。
 
 11 月 16 日的社区增补见[喂饭互动、连载用语与画面样本](research/2026-11-16/COMMUNITY_ADDENDUM.md)及[来源台账](research/2026-11-16/SOURCE_LEDGER.md)。现有版本先看[设定状态快照](research/2026-10-31/CURRENT_SETTING_STATE.md)，新增出处见[中英日韩资料](research/2026-10-31/MULTILINGUAL_RESEARCH.md)与[2026-11-07 台账](research/2026-11-07/SOURCE_LEDGER.md)。11 月 7 日一轮补的是 10 月中下旬起的 [AI 娘账号自主运营与评论区鱼灾](research/2026-11-07/AI_ACCOUNT_WAVE.md)、[中文社区增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md)与[争论记录](research/2026-11-07/ARGUMENTS.md)；没有生成图片。目标是让日常画图、写人设和角色对话先在库内完成查阅，不必每次重新搜索整个圈子。
 

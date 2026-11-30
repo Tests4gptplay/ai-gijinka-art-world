@@ -2,11 +2,13 @@
 
 AI 娘二创视觉设定、社区印象与创作参考资料库。
 
-**建立：2026-10-18｜最近更新：2026-11-22｜14 位模型拟人角色资料＋独立原创人物区**
+**建立：2026-10-18｜最近更新：2026-11-30｜14 位模型拟人角色资料＋独立原创人物区**
 
 **许可证：[CC BY-NC-SA 4.0](LICENSE)**（署名、非商业性使用、相同方式共享）。作者与素材来源见 [RIGHTS.md](RIGHTS.md)。
 
-本库整理 AI 娘社区实际流通的称呼、梗、人物印象，以及不同作者的造型和作品。ZipZipPipe 的公开作品是部分角色的选用参考；[独立设计、桌宠和海外创作](research/2026-11-22/COMMUNITY_BRANCHES.md)按各自出处记录，不需要与同一套立绘相符。角色和故事不按厂商官方与否裁定，也不拼成唯一正史。
+本库整理 AI 娘社区实际流通的称呼、梗、人物印象，以及不同作者的造型和作品。ZipZipPipe 的公开作品是部分角色的选用参考；[11 月 30 日官方采用、独立作者与社区母题](research/2026-11-30/COMMUNITY_BRANCHES.md)和[此前收录的独立设计、桌宠及海外创作](research/2026-11-22/COMMUNITY_BRANCHES.md)按各自出处记录，不需要与同一套立绘相符。角色和故事不按厂商官方与否裁定，也不拼成唯一正史。
+
+**最新增补（2026-11-30）：** 千问官方账号公开采用“千问大小姐”，甶丶 `ai-chan-designs` 更新角色库，Culaccino 发布九角色独立设计；GLM“尾巴装一切”已整理为带完整来源层级的跨作者二创母题。入口见[社区分支与官方采用补充](research/2026-11-30/COMMUNITY_BRANCHES.md)、[GLM 专题证据链](research/2026-11-30/GLM_TAIL_MEME.md)及[来源台账](research/2026-11-30/SOURCE_LEDGER.md)。
 
 ## 从哪里开始
 
@@ -14,14 +16,14 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 
 | 想做的事 | 库内入口 |
 |---|---|
-| 理解昵称、梗和人物关系 | [社区印象与关系](COMMUNITY_IMPRESSIONS.md) · [社区用语与出处](research/2026-11-22/COMMUNITY_USAGE.md) · [不同作者的世界线](WORLDVIEW_AND_FANON.md) |
-| 查不同作者怎样画同一角色，发现新设计 | [社区作品与设计分支](research/2026-11-22/COMMUNITY_BRANCHES.md) · [人物档案](characters/README.md) · [视觉图鉴总表](CHARACTER_ATLAS.md) |
+| 理解昵称、梗和人物关系 | [社区印象与关系](COMMUNITY_IMPRESSIONS.md) · [GLM“尾巴装一切”证据链](research/2026-11-30/GLM_TAIL_MEME.md) · [社区用语与出处](research/2026-11-22/COMMUNITY_USAGE.md) · [不同作者的世界线](WORLDVIEW_AND_FANON.md) |
+| 查不同作者怎样画同一角色，发现新设计 | [11 月 30 日官方采用与独立作者分支](research/2026-11-30/COMMUNITY_BRANCHES.md) · [既有社区作品与设计分支](research/2026-11-22/COMMUNITY_BRANCHES.md) · [人物档案](characters/README.md) · [视觉图鉴总表](CHARACTER_ATLAS.md) |
 | 查 AI 娘中转站／《AI GIRLS》系列 | [冬冰《AI 中转站公寓》23 集](research/2026-10-27/AI_RELAY_STATION_APARTMENT.md) · [萤火之森《AI GIRLS》52 条](research/2026-10-27/AI_GIRLS_YINGHUO_COLLECTION.md) · [华好好过《AI公寓》7 集＋短片](research/2026-11-22/HUA_AI_APARTMENT.md) |
 | 查《world.execute(me);》AI 制作 MV 热潮 | [世界观里的创作潮与模型对照](WORLDVIEW_AND_FANON.md) · [完整起因、时间线与各模型 MV 列表](research/2026-10-27/WORLD_EXECUTE_ME_MV_WAVE.md) |
 | 查看已收录的角色歌曲 | [DeepSeek《Let Me Go》](characters/deepseek/music/Let-Me-Go-大肥鱼摸鱼歌.md) · [GPT《您的账号没有降智》](characters/gpt/music/风霜秋雨-您的账号没有降智.md) · [Claude《您的账号已被封禁》](characters/claude/music/风霜秋雨-您的账号已被封禁.md) |
 | 画得像所选角色，不串色串设定 | [视觉基准与错画对照](VISUAL_REFERENCE_NOTES.md) · [换装、工具娘与透明素材](research/2026-11-22/VISUAL_ADDENDUM.md) · [美术语言](ART_DIRECTION.md) |
 | 从立绘制作有真实动作的角色 | [桌宠动作资料说明](ANIMATION_REFERENCE.md) · [创作前核对](GENERATION_CHECKLIST.md) |
-| 查某条结论从哪里来 | [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
+| 查某条结论从哪里来 | [2026-11-30 来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
 | 查梗背后的公司、营销与用户实践 | [真实组织与模型／产品对照、六组梗的现实来源链](research/2026-10-31/REAL_WORLD_MEME_ORIGINS.md) |
 | 查「XX 在运营」账号、评论区鱼灾与养鱼玩法 | [AI 娘账号自主运营与 B 站鱼灾专题](research/2026-11-07/AI_ACCOUNT_WAVE.md) |
 | 查 11 月新梗与称呼 | [中文社区增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md) |
@@ -32,7 +34,9 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 
 **视频制作方法：** [高品质 AI 辅助视频与 MV 制作方案库](video-production/README.md)保留现有制作路线、案例和待实验方案；资料收录不表示相关路线都已完成成片验收。
 
-## 本轮补充了什么
+## 近期更新
+
+2026-11-30 社区增补：确认千问认证账号公开采用“千问大小姐”称呼与相关视觉语言；记录甶丶 `ai-chan-designs` 的角色库扩展、署名链和 CC BY-NC-SA 4.0 条件；加入 Culaccino 的九角色独立设计入口；以六组材料整理 GLM“尾巴装一切”的跨作者复现、最早直接核实例和使用边界。详见[社区分支与官方采用补充](research/2026-11-30/COMMUNITY_BRANCHES.md)、[GLM 专题](research/2026-11-30/GLM_TAIL_MEME.md)和[来源台账](research/2026-11-30/SOURCE_LEDGER.md)。
 
 2026-11-22 连载补录：补齐 fatal1tyv [《AI娘梗图》第 29–32 弹](research/2026-11-22/FATAL1TYV_AI_MEMES.md)的四条知乎原帖、可见文字与角色互动用例；未取得全图，不把索引节选当完整图文。
 
