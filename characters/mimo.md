@@ -29,3 +29,11 @@ MiMo／小米的对应可作基本认人信息；没有据此推导与其他模�
 ## 证据与待补
 
 原帖本轮无法直接打开；作者、尺寸与 CC BY-NC（版本号未明）来自固定归档的声明，不升级成新获取的独立授权。完整 Q 版动作原件与跨作者性格共识尚缺。本次不新增转载图片。
+
+## @甶丶原创角色库分支（固定版本 9923dd5）
+
+固定版本中，MiMo 兔娘作为 @甶丶原创主库角色拥有幻想侧 a、科技侧 b、三档立绘、三视图、补充设定、Q 版和头像。下图并排展示两套代表立绘；完整 13 张标准包从[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A7%92%E8%89%B2)进入。
+
+![MiMo 兔娘幻想侧与科技侧](../assets/fuzhu-ai-chan/9923dd5/originals/mimo.jpg)
+
+[15 位原创角色总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

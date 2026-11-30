@@ -36,3 +36,13 @@ Grok 娘、蝠翼形象是本库可直接定位的识别信息。网上“毒舌
 - [Claude 参与改编的像素童话（2026-10-20）](https://www.bilibili.com/video/BV1Dnnc6gE19/)：原简介明确 Grok 属所引用的角色参考图之一，GPT 负责该投稿的像素形象绘制（N16）。
 
 来源台账：[N07、N16](../research/2026-10-27/SOURCE_LEDGER.md)。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+金发酷女孩的后街轻未来方向。
+
+[九角色总入口](culaccino-designs.md#grok) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino Grok](../assets/culaccino/2026-11-27-ai-gijinka-designs/grok-01-street-future.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。

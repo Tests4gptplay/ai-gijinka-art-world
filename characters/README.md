@@ -1,6 +1,6 @@
 # 人物资料入口
 
-视觉基准核对日期：2026-10-24；新增作品索引：2026-11-30。这里按本库选定的视觉基准整理 **14 位模型拟人角色**；不是全网角色的穷尽名单。每页把实际外观、称呼与梗、关系线索、创作建议及尚缺证据分开，既方便画图，也方便编写对话。
+视觉基准核对日期：2026-10-24；新增作品索引：2026-12-01。这里按本库选定的视觉基准整理 **14 位模型拟人角色**；不是全网角色的穷尽名单。每页把实际外观、称呼与梗、关系线索、创作建议及尚缺证据分开，既方便画图，也方便编写对话。
 
 正常比例、Q 版、换装和某个作者的剧情是不同维度。表中的“较明确”只描述已有证据，不表示全社区只有一种创作方式。未知项留空，不按品牌印象补造人格。
 
@@ -21,7 +21,18 @@
 | [混元 / Hunyuan](hunyuan.md) | ZipZipPipe《一些更新》p03 归档 | 黑长发、红围巾、中式黑白袍、企鹅挂件 | 基准外形已定位；性格／关系待补 |
 | [MiMo](mimo.md) | 甶丶《娘化mimo》归档 | 银白双马尾、橙黑机能装、兔元素、黑白异色袜 | 作者及立绘／三视图已定位；性格／关系待补 |
 
-**这 14 页不是收录上限。** LongCat、MOSS-Image、点点、百灵、U2、Step 等已有作品入口；同名人物也可有不一样的视觉版本。先在[社区作品与设计分支](../research/2026-11-22/COMMUNITY_BRANCHES.md)确认作者与具体作品，再选下游参考。2026-11-30 新增的[官方采用与独立作者分支](../research/2026-11-30/COMMUNITY_BRANCHES.md)另列千问官方账号采用、甶丶原创主库与社区角色二创区、Culaccino 九角色设计；这些入口不改写本表的 14 角色基线。
+## 其它可选视觉分支
+
+这 14 个基准页不是收录上限，同名人物也可以有不同作者的视觉版本。新增分支已提供库内图片入口，不需要先去外站猜图在哪里。
+
+| 分支 | 覆盖范围 | 库内可见入口 |
+|---|---|---|
+| Culaccino 九角色独立设计 | DeepSeek、Claude、GPT、Gemini、Qwen、Grok、Kimi、Seed、GLM，合计 19 张完整图 | [九角色人物图集](culaccino-designs.md) · [素材图库](../assets/culaccino/2026-11-27-ai-gijinka-designs/README.md) |
+| @甶丶原创主库 | MOSS、MiMo、LongCat、点点、Codex、Ling、Unisound、WorkBuddy、MAI、混元、StepFun、MiniMax、Muse、Nemotron、Gemma | [15 位人物索引](fuzhu-ai-chan-designs.md#15-位原创角色) · [幻想／科技双形态预览](../assets/fuzhu-ai-chan/9923dd5/README.md#15-位原创角色) |
+| @甶丶衍生差分 | Gemini、Claude、GPT、Qwen、GLM、DeepSeek、豆包的多型号／多参数档位改版 | [7 个家族对比](fuzhu-ai-chan-designs.md#7-个社区既有角色衍生家族) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md) |
+| 此前社区分支 | LongCat、MOSS-Image、点点、百灵、U2、Step、海外演绎与桌宠 | [2026-11-22 社区作品与设计分支](../research/2026-11-22/COMMUNITY_BRANCHES.md) |
+
+Culaccino 分支已经回写上述九个人物页；@甶丶差分已经回写 DeepSeek、Claude、GPT、Gemini、Qwen、GLM、Seed／豆包页，原创主库的 MiMo、混元、MiniMax 也有对应人物页预览。其余 12 位 @甶丶原创角色从汇总人物索引进入。
 
 ## 如何用这一层资料
 

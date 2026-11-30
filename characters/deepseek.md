@@ -93,3 +93,23 @@ ZipZipPipe 在 [《DeepSeek V4.1 Flash》](https://www.bilibili.com/opus/1260500
 - [u/No-Natural391 的实时互动作品](https://www.reddit.com/r/DeepSeek/comments/1xlsud3/i_made_deepseekchan_realtime_interactive_chatable/)：作者用 DeepSeek-chan／Big Fat Fish 介绍 AI＋3D 小游戏。演示入口未成功运行，不补写玩法或完整造型。
 
 这些用例补充“喂饭”从图文笑话进入交互作品的传播，不说明她必须总在吃饭。第一项的动作条带是项目声明的 AI 生成衍生素材，不能当角色原作者动画；两个作品的首发日期均有索引冲突，暂不写确定日期。详见[来源、实际读取范围与署名 R01–R02](../research/2026-11-16/SOURCE_LEDGER.md)。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+国风校服版与 Yuniess 未来延续版两套方向。
+
+[九角色总入口](culaccino-designs.md#deepseek) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino DeepSeek 方案 1](../assets/culaccino/2026-11-27-ai-gijinka-designs/deepseek-01-school.png)
+
+![Culaccino DeepSeek 方案 2](../assets/culaccino/2026-11-27-ai-gijinka-designs/deepseek-02-yuniess.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## @甶丶多型号衍生差分（固定版本 9923dd5）
+
+固定上游版本把社区既有形象展开为 **DeepSeek Flash**。原角色设计来源：上善无形与 ZipZipPipe；改版绘制：@甶丶。它与 @甶丶原创主库分开，完整差分立绘和源 PNG 见[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA)，本库提供可直接浏览的对比预览。
+
+![DeepSeek Flash对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/deepseek.jpg)
+
+[15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

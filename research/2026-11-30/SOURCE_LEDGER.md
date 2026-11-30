@@ -20,10 +20,14 @@
 - 作者：Culaccino
 - 页面：[《分享一套自己设计的AI娘人设》](https://zhuanlan.zhihu.com/p/2104255047047685581)
 - 页面状态：2026-11-27 14:47 编辑。
-- 读取范围：完整公开正文及九名角色分段；未搬运文章配图。
-- 直接可见：作者分别整理 DeepSeek、Claude、GPT、Gemini、Qwen、Grok、Kimi、Seed、GLM 的造型母题、道具和作者自设背景，并在开头写“喜欢可以随意取用”。
-- 可支持：这是一套可单独选择的作者设计分支，可用于检索造型方向和区分角色。
-- 边界：文章中的人物关系、背景和性格属于 Culaccino 的连续性；“随意取用”是公开使用态度，不等于标准化许可证，本库因此只保留链接和摘要，不收录图片文件。
+- 读取范围：完整公开正文、九名角色分段及原文 19 张设计图。
+- 本地保存：[人物图集](../../characters/culaccino-designs.md) · [19 张 PNG](../../assets/culaccino/2026-11-27-ai-gijinka-designs/README.md) · [尺寸、字节数与 SHA-256](../../assets/culaccino/2026-11-27-ai-gijinka-designs/manifest.json)
+- 直接可见：
+  - DeepSeek 2 张、Claude 4 张、GPT 1 张、Gemini 6 张、Qwen 1 张、Grok 1 张、Kimi 2 张、Seed 1 张、GLM 1 张；
+  - 作者分别说明各角色的造型母题、道具和自设背景；
+  - 开头公开写有“喜欢可以随意取用”。
+- 可支持：这是一套可单独选择并可直接查看图版的作者设计分支；本库可按角色记录其服装、道具和画面辨识点。
+- 权利与边界：本库据作者公开使用态度作非商业资料转载，并保留作者、原文、文件映射和指纹；该句话不是标准化许可证。人物关系、背景和性格属于 Culaccino 连续性，不升格为全社区共识。
 
 ## B02：甶丶 ai-chan-designs 角色库与 2026-11-30 更新
 
@@ -32,14 +36,17 @@
 - 视频日期：2026-11-30
 - 仓库固定版本：[fuzhu-ai-chan/ai-chan-designs @ 9923dd5](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898)
 - 许可文件：[LICENSE](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/9923dd517c6e1afddef1e831f4bfb8130fbbe898/LICENSE) · [版权与授权](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)
-- 读取范围：视频页标题、作者、日期和完整简介；固定版本 README、LICENSE 与《版权与授权》全文。
+- 读取范围：视频页标题、作者、日期和完整简介；固定版本 README、LICENSE、《版权与授权》、15 位原创角色设定文件、203 张原创主库图像文件清单与 38 张衍生差分图像清单。
+- 本地保存：[人物索引](../../characters/fuzhu-ai-chan-designs.md) · [22 张网页预览](../../assets/fuzhu-ai-chan/9923dd5/README.md) · [源路径、源 SHA-256、预览 SHA-256](../../assets/fuzhu-ai-chan/9923dd5/manifest.json) · [修改及许可说明](../../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)
 - 直接可见：
-  - README 将 MOSS、MiMo、LongCat、点点、Codex、Ling、Unisound、WorkBuddy、MAI、混元、StepFun、MiniMax、Muse、Nemotron、Gemma 列入原创主库；标准包以 a／b 两套平行服装、大中小三档立绘、三视图、补充设定、Q 版和头像组成。
-  - 社区角色二创另设分区；DeepSeek 的上游来源写为“上善无形 & ZipZipPipe”，Gemini、Claude、GPT、Qwen、GLM 写为 ZipZipPipe，不能倒写成甶丶原创。
-  - 根许可证为 CC BY-NC-SA 4.0；《版权与授权》要求署名 @甶丶、非商业使用、相同方式共享。社区角色二创仍须同时遵守其上游来源和署名链。
-  - 视频简介对应介绍新增原创角色、不同模型档位、Live2D 皮肤、MiMo 3D 版本及若干社区角色二创更新。
-- 可支持：该仓库可作为可复用的独立角色库和社区角色衍生分支入口，且能明确区分原创主库与上游二创。
-- 不可支持：不替换本库已采用的 14 角色基线；不能把社区角色二创区写成甶丶原创，也不能只引用根许可证而省略上游作者署名。
+  - 原创主库为 MOSS、MiMo、LongCat、点点、Codex、Ling、Unisound、WorkBuddy、MAI、混元、StepFun、MiniMax、Muse、Nemotron、Gemma，共 15 位、203 张物料；
+  - 标准包由幻想侧 a／科技侧 b、大中小档立绘、三视图、补充设定、Q 版和头像组成，Muse 等角色按模型家族另有四档展开；
+  - 社区衍生区为 Gemini 12 档、Claude 5 档、GPT 4 档、Qwen 4 档、GLM 2 档、DeepSeek Flash 1 档、豆包 4 档，合计 32 张差分立绘与 6 张对比图；
+  - DeepSeek 上游设计来源为“上善无形 & ZipZipPipe”，Gemini、Claude、GPT、Qwen、GLM 为 ZipZipPipe；衍生区不能倒写成甶丶原创；
+  - 根许可证为 CC BY-NC-SA 4.0，要求署名、非商业使用、相同方式共享。
+- 本地改动：15 张原创角色预览由幻想侧与科技侧代表立绘缩放、白底化、并排拼接；7 张衍生家族预览由上游对比图或代表立绘缩放、白底化。完整 PNG 仍由固定上游版本提供。
+- 可支持：该仓库是成套独立角色库和社区角色衍生分支；本库读者可先看本地预览，再进入固定版本取得完整三视图、设定、Q 版和头像。
+- 不可支持：不能把社区衍生区写成甶丶原创，不能省略上游作者署名，也不能把预览图误写为未修改的源 PNG。
 
 ## T01–T06：GLM“尾巴装一切”证据组
 

@@ -27,3 +27,11 @@ MiniMax、海螺娘／海螺姑娘在相关作品中有线索；“海螺娘”�
 ## 本轮补齐与待补
 
 补齐旧图鉴缺失的 **00:47 可复核样本**。它是视频观察位置，不是宣称取得了原作者可再分发的独立 Q 版 PNG。原版多视图与统一性格仍待补。
+
+## @甶丶原创角色库分支（固定版本 9923dd5）
+
+固定版本中，MiniMax 娘作为 @甶丶原创主库角色拥有幻想侧 a、科技侧 b、三档立绘、三视图、补充设定、Q 版和头像。下图并排展示两套代表立绘；完整 13 张标准包从[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A7%92%E8%89%B2)进入。
+
+![MiniMax 娘幻想侧与科技侧](../assets/fuzhu-ai-chan/9923dd5/originals/minimax.jpg)
+
+[15 位原创角色总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

@@ -2,13 +2,27 @@
 
 AI 娘二创视觉设定、社区印象与创作参考资料库。
 
-**建立：2026-10-18｜最近更新：2026-11-30｜14 位模型拟人角色资料＋独立原创人物区**
+**建立：2026-10-18｜最近更新：2026-12-01｜14 位模型拟人角色资料＋独立原创人物区**
 
 **许可证：[CC BY-NC-SA 4.0](LICENSE)**（署名、非商业性使用、相同方式共享）。作者与素材来源见 [RIGHTS.md](RIGHTS.md)。
 
 本库整理 AI 娘社区实际流通的称呼、梗、人物印象，以及不同作者的造型和作品。ZipZipPipe 的公开作品是部分角色的选用参考；[11 月 30 日官方采用、独立作者与社区母题](research/2026-11-30/COMMUNITY_BRANCHES.md)和[此前收录的独立设计、桌宠及海外创作](research/2026-11-22/COMMUNITY_BRANCHES.md)按各自出处记录，不需要与同一套立绘相符。角色和故事不按厂商官方与否裁定，也不拼成唯一正史。
 
-**最新增补（2026-11-30）：** 千问官方账号公开采用“千问大小姐”，甶丶 `ai-chan-designs` 更新角色库，Culaccino 发布九角色独立设计；GLM“尾巴装一切”已整理为带完整来源层级的跨作者二创母题。入口见[社区分支与官方采用补充](research/2026-11-30/COMMUNITY_BRANCHES.md)、[GLM 专题证据链](research/2026-11-30/GLM_TAIL_MEME.md)及[来源台账](research/2026-11-30/SOURCE_LEDGER.md)。
+## 最新增补（2026-12-01）
+
+| 新内容 | 本库现在实际提供什么 | 直接入口 |
+|---|---|---|
+| 千问官方账号采用 | “千问大小姐”称呼，以及浅蓝长发、蓝白中式服装、折扇等公开采用的视觉语言 | [说明与证据](research/2026-11-30/COMMUNITY_BRANCHES.md#千问官方账号采用千问大小姐) |
+| @甶丶 ai-chan-designs | 15 位原创角色的幻想／科技双形态预览和人物索引；7 个既有社区角色的多型号差分对比；源库完整物料为 203 + 38 张 | [人物索引与 22 张本地预览](characters/fuzhu-ai-chan-designs.md) · [素材图库](assets/fuzhu-ai-chan/9923dd5/README.md) · [固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898) |
+| Culaccino 九角色设计 | DeepSeek、Claude、GPT、Gemini、Qwen、Grok、Kimi、Seed、GLM 共 19 张完整设计图，已按角色放进人物页和本地图库 | [九角色人物图集](characters/culaccino-designs.md) · [19 张本地原图](assets/culaccino/2026-11-27-ai-gijinka-designs/README.md) · [素材清单](assets/culaccino/2026-11-27-ai-gijinka-designs/manifest.json) |
+| GLM“尾巴装一切” | 糖果、钥匙、工具、笔记、鸡蛋等尾巴收纳用例，按作者与证据强度整理 | [专题证据链](research/2026-11-30/GLM_TAIL_MEME.md) |
+
+### 直接看图
+
+| Culaccino 九角色 | @甶丶 15 位原创角色 | @甶丶 7 个衍生家族 |
+|---|---|---|
+| [![Culaccino Gemini 设计](assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-01.png)](characters/culaccino-designs.md) | [![@甶丶 Muse 幻想与科技预览](assets/fuzhu-ai-chan/9923dd5/originals/muse.jpg)](characters/fuzhu-ai-chan-designs.md#15-位原创角色) | [![@甶丶 Gemini 十二档预览](assets/fuzhu-ai-chan/9923dd5/derivatives/gemini.jpg)](characters/fuzhu-ai-chan-designs.md#7-个社区既有角色衍生家族) |
+| [9 个角色、19 张图](characters/culaccino-designs.md) | [15 位原创人物索引](characters/fuzhu-ai-chan-designs.md#15-位原创角色) | [7 个差分家族](characters/fuzhu-ai-chan-designs.md#7-个社区既有角色衍生家族) |
 
 ## 从哪里开始
 
@@ -17,7 +31,7 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 | 想做的事 | 库内入口 |
 |---|---|
 | 理解昵称、梗和人物关系 | [社区印象与关系](COMMUNITY_IMPRESSIONS.md) · [GLM“尾巴装一切”证据链](research/2026-11-30/GLM_TAIL_MEME.md) · [社区用语与出处](research/2026-11-22/COMMUNITY_USAGE.md) · [不同作者的世界线](WORLDVIEW_AND_FANON.md) |
-| 查不同作者怎样画同一角色，发现新设计 | [11 月 30 日官方采用与独立作者分支](research/2026-11-30/COMMUNITY_BRANCHES.md) · [既有社区作品与设计分支](research/2026-11-22/COMMUNITY_BRANCHES.md) · [人物档案](characters/README.md) · [视觉图鉴总表](CHARACTER_ATLAS.md) |
+| 查不同作者怎样画同一角色，发现新设计 | [Culaccino 九角色图集](characters/culaccino-designs.md) · [@甶丶 15 位原创角色与 7 个衍生家族](characters/fuzhu-ai-chan-designs.md) · [11 月 30 日分支说明](research/2026-11-30/COMMUNITY_BRANCHES.md) · [人物档案](characters/README.md) · [视觉图鉴总表](CHARACTER_ATLAS.md) |
 | 查 AI 娘中转站／《AI GIRLS》系列 | [冬冰《AI 中转站公寓》23 集](research/2026-10-27/AI_RELAY_STATION_APARTMENT.md) · [萤火之森《AI GIRLS》52 条](research/2026-10-27/AI_GIRLS_YINGHUO_COLLECTION.md) · [华好好过《AI公寓》7 集＋短片](research/2026-11-22/HUA_AI_APARTMENT.md) |
 | 查《world.execute(me);》AI 制作 MV 热潮 | [世界观里的创作潮与模型对照](WORLDVIEW_AND_FANON.md) · [完整起因、时间线与各模型 MV 列表](research/2026-10-27/WORLD_EXECUTE_ME_MV_WAVE.md) |
 | 查看已收录的角色歌曲 | [DeepSeek《Let Me Go》](characters/deepseek/music/Let-Me-Go-大肥鱼摸鱼歌.md) · [GPT《您的账号没有降智》](characters/gpt/music/风霜秋雨-您的账号没有降智.md) · [Claude《您的账号已被封禁》](characters/claude/music/风霜秋雨-您的账号已被封禁.md) |
@@ -36,7 +50,7 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 
 ## 近期更新
 
-2026-11-30 社区增补：确认千问认证账号公开采用“千问大小姐”称呼与相关视觉语言；记录甶丶 `ai-chan-designs` 的角色库扩展、署名链和 CC BY-NC-SA 4.0 条件；加入 Culaccino 的九角色独立设计入口；以六组材料整理 GLM“尾巴装一切”的跨作者复现、最早直接核实例和使用边界。详见[社区分支与官方采用补充](research/2026-11-30/COMMUNITY_BRANCHES.md)、[GLM 专题](research/2026-11-30/GLM_TAIL_MEME.md)和[来源台账](research/2026-11-30/SOURCE_LEDGER.md)。
+2026-11-30 至 12-01 社区增补：确认千问认证账号公开采用“千问大小姐”；把 Culaccino 九角色的 19 张完整设计图做成[本库人物图集](characters/culaccino-designs.md)并写入九个人物页；把 @甶丶 ai-chan-designs 固定版本的 15 位原创角色和 7 个衍生家族做成[本地可视索引](characters/fuzhu-ai-chan-designs.md)，同时保留源文件指纹、署名链和许可；以六组材料整理 GLM“尾巴装一切”的跨作者复现。详见[社区分支补充](research/2026-11-30/COMMUNITY_BRANCHES.md)、[GLM 专题](research/2026-11-30/GLM_TAIL_MEME.md)和[来源台账](research/2026-11-30/SOURCE_LEDGER.md)。
 
 2026-11-22 连载补录：补齐 fatal1tyv [《AI娘梗图》第 29–32 弹](research/2026-11-22/FATAL1TYV_AI_MEMES.md)的四条知乎原帖、可见文字与角色互动用例；未取得全图，不把索引节选当完整图文。
 
@@ -66,9 +80,17 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 
 ## 图像与来源
 
-[assets/manifest.json](assets/manifest.json)记录 **12 张既有技术预览及 3 张新增 DeepSeek 参考图**的来源和文件信息。三张新增图片保存在 [assets/deepseek](assets/deepseek/)，在 [DeepSeek 人物档案](characters/deepseek.md#长短裙参考图)集中展示；既有预览覆盖 11 位角色。Mistral、混元、MiMo 的人物页提供精确的固定归档与原帖入口。
+本库现有 **56 张可直接浏览的本地图像**，按来源分别维护清单：
 
-DeepSeek 的原型署名链为 **上善无形 → ZipZipPipe 的 DeepSeek 女仆二创**。MiMo 本库采用的立绘和三视图来自 **甶丶**，不统一归给 ZipZipPipe。正常比例稿在部分素材仓叫作 `adult`，这里只是素材分类，不据此推断角色年龄。
+| 集合 | 本地图像 | 内容 | 入口 |
+|---|---:|---|---|
+| ZipZipPipe／既有参考 | 15 | 12 张技术预览 + 3 张 DeepSeek 长短裙参考 | [素材说明](assets/README.md#既有技术预览) · [主清单](assets/manifest.json) |
+| Culaccino 九角色 | 19 | 九名角色的完整 PNG 设计图 | [图库](assets/culaccino/2026-11-27-ai-gijinka-designs/README.md) · [逐文件 SHA-256](assets/culaccino/2026-11-27-ai-gijinka-designs/manifest.json) |
+| @甶丶角色库 | 22 | 15 位原创角色双形态网页预览 + 7 个衍生家族对比预览 | [图库](assets/fuzhu-ai-chan/9923dd5/README.md) · [源文件与预览 SHA-256](assets/fuzhu-ai-chan/9923dd5/manifest.json) |
+
+Culaccino 的 19 张图按作者公开的“喜欢可以随意取用”说明做非商业资料转载，并保留作者与原文链接；这句话不是标准许可证。@甶丶预览来自固定上游提交，经过缩放、白底化和双图拼接，按 CC BY-NC-SA 4.0 使用；完整 203 张原创主库与 38 张衍生差分源物料仍从固定上游版本取得。具体署名与再利用条件见 [RIGHTS.md](RIGHTS.md)。
+
+DeepSeek 的原型署名链为 **上善无形 → ZipZipPipe 的 DeepSeek 女仆二创**。MiMo 本库采用的立绘和三视图来自 **甶丶**，不统一归给 ZipZipPipe。正常比例稿在部分素材仓叫作 adult，这里只是素材分类，不据此推断角色年龄。
 
 Pixiv p10 曾被第三方索引标成 Gemini 变体；现已与作者《AI娘第二批，有Seed（豆包底模）》首图对照，归类为 Seed／豆包。两份旧索引与复核依据见 [Seed／豆包档案](characters/doubao.md)。
 
@@ -80,7 +102,7 @@ Pixiv p10 曾被第三方索引标成 Gemini 变体；现已与作者《AI娘第
 | 视频九人展示 | 已观察指定时间样本，记录画面信息；未声称逐帧审看全部视频 |
 | 常见称呼与梗 | 保留代表原帖、作者、日期和实际读取范围；转贴不算独立创作 |
 | 统一性格与固定关系 | 许多人物证据不足，明确留空，不用单篇私设填满 |
-| 图片资料 | 保留 12 张既有预览，新增 3 张 DeepSeek 长短裙参考图 |
+| 图片资料 | 本地共 56 张：15 张既有参考、19 张 Culaccino 完整设计图、22 张 @甶丶网页预览；各集合有独立清单和指纹 |
 | 动画 | 已整理动作与衔接参考；没有把单张立绘、表情拼图当作完整动画 |
 | AI 娘自主运营账号与评论区 Agent | 记录账号自述、页面文字与第三方工具入口；账号行为不当作角色设定；部分链接、授权与平台规则未核 |
 | 原创人物 | 保留独立创作记录，不反向当作社区原作证据 |

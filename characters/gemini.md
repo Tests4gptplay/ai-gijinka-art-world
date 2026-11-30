@@ -69,3 +69,31 @@ Lev 的 [Argon](https://ai.thatlev.com/blog/meet-the-ai-model-characters)穿薄�
 - [Claude 参与改编的像素童话（2026-10-20）](https://www.bilibili.com/video/BV1Dnnc6gE19/)：简介列 Gemini 为作品使用的角色视觉参考之一，并单独署名所用人物图来源（N16）。
 
 来源台账：[N07、N14、N16](../research/2026-10-27/SOURCE_LEDGER.md)。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+双子、星空、数据库与面部彩绘方向，共六张配色／审美变体。
+
+[九角色总入口](culaccino-designs.md#gemini) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino Gemini 方案 1](../assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-01.png)
+
+![Culaccino Gemini 方案 2](../assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-02.png)
+
+![Culaccino Gemini 方案 3](../assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-03.png)
+
+![Culaccino Gemini 方案 4](../assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-04.png)
+
+![Culaccino Gemini 方案 5](../assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-05.png)
+
+![Culaccino Gemini 方案 6](../assets/culaccino/2026-11-27-ai-gijinka-designs/gemini-06.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## @甶丶多型号衍生差分（固定版本 9923dd5）
+
+固定上游版本把社区既有形象展开为 **Gemini 十二档**。原角色设计来源：ZipZipPipe；改版绘制：@甶丶。它与 @甶丶原创主库分开，完整差分立绘和源 PNG 见[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA)，本库提供可直接浏览的对比预览。
+
+![Gemini 十二档对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/gemini.jpg)
+
+[15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

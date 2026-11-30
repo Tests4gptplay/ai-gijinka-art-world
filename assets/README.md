@@ -1,6 +1,14 @@
 # 已保存的图片材料
 
-本目录保存 **15 张图片**：12 张既有技术预览，另加 2026-10-25 3 张 DeepSeek 长短裙参考图。图片信息见 [manifest.json](manifest.json)，许可证与署名见 [RIGHTS.md](../RIGHTS.md)。
+本目录当前提供 **56 张可直接在 GitHub 浏览的图片**。不同来源分开维护授权、原文件或预览说明和机器清单。
+
+| 集合 | 数量 | 本库保存形式 | 入口 |
+|---|---:|---|---|
+| 既有 ZipZipPipe／DeepSeek 参考 | 15 | 12 张技术预览 + 3 张原内容 DeepSeek 参考图 | [下方说明](#deepseek-长短裙参考图) · [manifest.json](manifest.json) |
+| Culaccino 九角色设计 | 19 | 原文完整 PNG | [图库](culaccino/2026-11-27-ai-gijinka-designs/README.md) · [清单](culaccino/2026-11-27-ai-gijinka-designs/manifest.json) |
+| @甶丶 ai-chan-designs | 22 | 15 张原创角色双形态 JPEG 预览 + 7 张衍生家族预览 | [图库](fuzhu-ai-chan/9923dd5/README.md) · [清单](fuzhu-ai-chan/9923dd5/manifest.json) · [许可](fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md) |
+
+要按人物浏览，进入 [Culaccino 九角色人物图集](../characters/culaccino-designs.md) 或 [@甶丶 15 位原创角色与 7 个衍生家族索引](../characters/fuzhu-ai-chan-designs.md)。全部作者、许可和署名链见 [RIGHTS.md](../RIGHTS.md)。
 
 ## DeepSeek 长短裙参考图
 

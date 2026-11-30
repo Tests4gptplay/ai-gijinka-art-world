@@ -56,3 +56,21 @@ ZipZipPipe 的 [《万圣节GLM》](https://www.bilibili.com/opus/12646219818582
 现实背景是智谱／Z.ai 经由 ZCode 多轮赠送 GLM 额度的营销及用户领取使用实践；已定位 8 月官方公告、小众软件领取指南、知乎心得和 V2EX 自然接梗。ZCode 后续 Weekend Build V 也使用鸡蛋表情宣传赠额；萤火之森QWQ《AI GIRLS》第 16 话约 01:00，GLM 递出鸡蛋，气泡直接写 Token。[来源与活动日期](../research/2026-10-31/GLM_EGG_MEME.md)
 
 《AI GIRLS》的尾巴收纳用例已并入上文跨作者证据链；该系列另外把 GLM 写成夜间清醒而白天困倦的室友：第 16 话来访，第 17 话与千问正式留下；猫来访篇里安坐着被猫选作休息处。具体画面与时间码见[系列人物和实看记录](../research/2026-10-27/AI_GIRLS_YINGHUO_COLLECTION.md#人物与互动)。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+披风／马甲、鸡蛋、代码与安全漏洞元素组成的黑客大小姐方向。
+
+[九角色总入口](culaccino-designs.md#glm) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino GLM](../assets/culaccino/2026-11-27-ai-gijinka-designs/glm-01-hacker.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## @甶丶多型号衍生差分（固定版本 9923dd5）
+
+固定上游版本把社区既有形象展开为 **GLM 双档**。原角色设计来源：ZipZipPipe；改版绘制：@甶丶。它与 @甶丶原创主库分开，完整差分立绘和源 PNG 见[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA)，本库提供可直接浏览的对比预览。
+
+![GLM 双档对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/glm.jpg)
+
+[15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

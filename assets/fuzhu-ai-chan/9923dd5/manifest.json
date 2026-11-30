@@ -1,0 +1,464 @@
+{
+  "schema_version": 1,
+  "collection": "@甶丶 AI 娘角色库网页预览",
+  "source_repository": "https://github.com/fuzhu-ai-chan/ai-chan-designs",
+  "source_commit": "9923dd517c6e1afddef1e831f4bfb8130fbbe898",
+  "source_commit_url": "https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898",
+  "source_inventory": {
+    "original_character_files": 203,
+    "derivative_files": 38,
+    "preview_original_characters": 15,
+    "preview_derivative_families": 7
+  },
+  "creator": "@甶丶",
+  "license": "CC BY-NC-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+  "modification_note": "本库为 GitHub 浏览生成了缩放、白底和双图拼接 JPEG 预览；未改动源角色设计，完整原始物料请到固定上游提交查看。",
+  "generated_date": "2026-12-01",
+  "originals": [
+    {
+      "slug": "moss",
+      "name": "MOSS 娘",
+      "brand": "MOSS 大模型",
+      "summary": "奇幻侧／科技侧；标准包外另有官方 IP 征集优化版",
+      "preview": "originals/moss.jpg",
+      "preview_sha256": "a379d2f5e1945a41b3bbe36b3f6f67b4f62ffe498ad19016e808a595b07af91d",
+      "preview_dimensions": [
+        1390,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/moss/01_立绘/moss a 大.png",
+          "sha256": "83c7de28e0826302234e4c06fee1378d4e2ae48662223eecb5a6fb28a0f9686a"
+        },
+        {
+          "path": "角色/moss/01_立绘/moss b 大.png",
+          "sha256": "686043a4080d6f1dfaacd17a7f1556aafdcfe482bc8a2c7e898ca5c23ac01415"
+        }
+      ]
+    },
+    {
+      "slug": "mimo",
+      "name": "MiMo 兔娘",
+      "brand": "小米 MiMo",
+      "summary": "魔女幻想装／橙白黑科技装；兔耳、MIMO 袜字与米字瞳光",
+      "preview": "originals/mimo.jpg",
+      "preview_sha256": "3a02d595ce7cbc748fbfe9f2c8f56f03a53e5b2401a3cadb604bb92caf60d773",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/mimo/01_立绘/mimo a 大.png",
+          "sha256": "19059f60c2311a296bbbfb2d4c144f8738697bafb9ca5fad14b5f1d7db8999cf"
+        },
+        {
+          "path": "角色/mimo/01_立绘/mimo b 大.png",
+          "sha256": "ccabdd1253a5da99346bfaa3cde6cf8d28cb8cb86061ab94939388f6d830dd71"
+        }
+      ]
+    },
+    {
+      "slug": "longcat",
+      "name": "LongCat 娘",
+      "brand": "美团 LongCat",
+      "summary": "龙猫主题的幻想侧／科技侧双世界",
+      "preview": "originals/longcat.jpg",
+      "preview_sha256": "f01b5b659dbb2551054338af1aa4d3d4dd5c36ad33e8ba35fd181947c0f3c20a",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/longcat/01_立绘/longcat a 大.png",
+          "sha256": "b7f00ab29ec6d68adb4e6fccb2e4841a05d99a8cb0171a991318997f05ebe349"
+        },
+        {
+          "path": "角色/longcat/01_立绘/longcat b 大.png",
+          "sha256": "48257feb851deb88369d83e7044541a1d7c1afdb2a48abb09cf76dacadaa2288"
+        }
+      ]
+    },
+    {
+      "slug": "diandian",
+      "name": "点点",
+      "brand": "小红书点点",
+      "summary": "统一以“点点”称呼的幻想侧／科技侧设计",
+      "preview": "originals/diandian.jpg",
+      "preview_sha256": "16b52416847645932f734707064e52a1b6ee04ca6ce7b26dfaf76598373ba80c",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/diandian/01_立绘/dots a 大.png",
+          "sha256": "2f37a646a04fec7bb6b989c93ef81405d6a84d87c2d6f74eca3a82c8e124f5e5"
+        },
+        {
+          "path": "角色/diandian/01_立绘/dots b 大.png",
+          "sha256": "6c8304a37e0af1353ad7991af8b58b9d7d8185e134c21a4c090954bae14b0e68"
+        }
+      ]
+    },
+    {
+      "slug": "codex",
+      "name": "Codex 娘",
+      "brand": "OpenAI Codex",
+      "summary": "法典魔导师／机械龙娘；龙角、龙翼、龙尾与终端符号",
+      "preview": "originals/codex.jpg",
+      "preview_sha256": "0c28dae3ec2ddc49dbdc84a56c4bbdd61347d65fa7e46568453d81e0791685a5",
+      "preview_dimensions": [
+        1526,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/codex/01_立绘/codex a 大.png",
+          "sha256": "ae0fed79a5a418b8835eb134b09fe9a69ec82811d92636ec1e94f05ad2ebe749"
+        },
+        {
+          "path": "角色/codex/01_立绘/codex b 大.png",
+          "sha256": "dc995e0ee4495e24e608c98522fc02cfbfa81e305e81988570d7863f84da0469"
+        }
+      ]
+    },
+    {
+      "slug": "ling",
+      "name": "Ling",
+      "brand": "蚂蚁百灵",
+      "summary": "修女式奇幻装／机械外骨骼科技装；钥匙、影子与触角",
+      "preview": "originals/ling.jpg",
+      "preview_sha256": "21577c08ddaffd3428b8df153715e11273d9995daea34e07af97360d96807501",
+      "preview_dimensions": [
+        1390,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/ling/01_立绘/ling a 大.png",
+          "sha256": "99982a922e782120330afb0b55e3ccc74304c8e4fbb2047f57adf9dda891b04b"
+        },
+        {
+          "path": "角色/ling/01_立绘/ling b 大.png",
+          "sha256": "0cd2972887f8446a0228108ea56b1477eb1a571e96103b2c2c944df135d83ef6"
+        }
+      ]
+    },
+    {
+      "slug": "unisound",
+      "name": "Unisound 娘",
+      "brand": "云知声",
+      "summary": "音叉杖奇幻装／特雷门琴全息装；身体可虚化或凝实",
+      "preview": "originals/unisound.jpg",
+      "preview_sha256": "6746ab5151b357c256a252fdc4632a62015a9b93940e8d9a93b665af3af33f56",
+      "preview_dimensions": [
+        1390,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/unisound/01_立绘/unisound a 大.png",
+          "sha256": "a2832c6fa089eda3d0210513f47565289ed91f92ab1cbfd383beb7d185e52133"
+        },
+        {
+          "path": "角色/unisound/01_立绘/unisound b 大.png",
+          "sha256": "14cd26a3e14514bb0a3a11a8698ac0dce986ad370bf15d347a880e3a2a7fdedf"
+        }
+      ]
+    },
+    {
+      "slug": "workbuddy",
+      "name": "WorkBuddy 娘",
+      "brand": "腾讯 WorkBuddy",
+      "summary": "魔法书记官／桌面办公搭档；猫耳、双竖点与待办勾",
+      "preview": "originals/workbuddy.jpg",
+      "preview_sha256": "e615b290148f4696d7fecd905bec1167de3cf3784eee06db9b4d1f7d0d68d6d8",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/workbuddy/01_立绘/workbuddy a 大.png",
+          "sha256": "f5eaa2a9d3996539e1d253f950263d1df56395e20fe1fb6021405e4bd1466f50"
+        },
+        {
+          "path": "角色/workbuddy/01_立绘/workbuddy b 大.png",
+          "sha256": "da1ef5b0fd7b0a1dfb7ae514df721c3032c7de228e9120da41b918d0a2c113c9"
+        }
+      ]
+    },
+    {
+      "slug": "mai",
+      "name": "MAI 娘",
+      "brand": "Microsoft AI",
+      "summary": "人文水彩绘梦师／Fluent 空间设计师；微软四色淡彩",
+      "preview": "originals/mai.jpg",
+      "preview_sha256": "0cb48dd6ea1deb6e88cd3e16ce4aaee35f65646bde665325b9718f636e85e616",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/mai/01_立绘/mai a 大.png",
+          "sha256": "fed7bdfd29a7bc0c18d081635ad5f2b2b6280056f8013c760de73667e8845389"
+        },
+        {
+          "path": "角色/mai/01_立绘/mai b 大.png",
+          "sha256": "1337ec40faa36924e81dd9f7f8ae21a2edf478c21d98821fcffa34a29fb478ff"
+        }
+      ]
+    },
+    {
+      "slug": "hunyuan",
+      "name": "混元娘",
+      "brand": "腾讯混元",
+      "summary": "玄冰企鹅司造／极地空间建模师；混元旋涡与企鹅伴宠",
+      "preview": "originals/hunyuan.jpg",
+      "preview_sha256": "4e8bee6d8bfeef5406bd7945e1aa0b21d77d09ad9155e97a33ff10f6d0e06592",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/hunyuan/01_立绘/hunyuan a 大.png",
+          "sha256": "1f0564601a27a655c42c49b02fe88eaabee6fb65aebc12e7eb9658c0e3701989"
+        },
+        {
+          "path": "角色/hunyuan/01_立绘/hunyuan b 大.png",
+          "sha256": "62063f1163f61f95eaebc516a0023f103e61f0e1b025d478b227fcbf23341ae4"
+        }
+      ]
+    },
+    {
+      "slug": "step",
+      "name": "StepFun 娘",
+      "brand": "阶跃星辰",
+      "summary": "星阶跃迁旅者／STEPX 领航员；阶跃函数、星辰与像素鸭",
+      "preview": "originals/step.jpg",
+      "preview_sha256": "1e85992f2e3660e107d9c13a66eb2f8878da9af02a23ef176d077d162eb39cc6",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/step/01_立绘/step a 大.png",
+          "sha256": "3de5a5a5961e847e3c6ef69689af0b67cd94ee457bc06737106763a5afbc80bf"
+        },
+        {
+          "path": "角色/step/01_立绘/step b 大.png",
+          "sha256": "a24064eac5c982fbf8852ca58babb76c6511942b391e3b5bdb4d98d201ff2a3c"
+        }
+      ]
+    },
+    {
+      "slug": "minimax",
+      "name": "MiniMax 娘",
+      "brand": "MiniMax／海螺／星野",
+      "summary": "深海声影歌姬／全模态导播；海螺、声波与六条章鱼触手",
+      "preview": "originals/minimax.jpg",
+      "preview_sha256": "3528ef24f0433cd945ebf60ea1da16403de51198e1c7b1782418faa4351a5415",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/minimax/01_立绘/minimax a 大.png",
+          "sha256": "2677d2f1791317695ece0f81839410c8931b5f53c5b97ea9b4d8d7ee3ed62d34"
+        },
+        {
+          "path": "角色/minimax/01_立绘/minimax b 大.png",
+          "sha256": "47b51fb5388b8f4f8eb1b4b3d95430aedf684535c12e6a621672f7095341961b"
+        }
+      ]
+    },
+    {
+      "slug": "muse",
+      "name": "Muse 娘",
+      "brand": "Meta Muse",
+      "summary": "灵感外勤牧师／全托管个人 Agent；Glimmer 至 Wonder 四档",
+      "preview": "originals/muse.jpg",
+      "preview_sha256": "590c1c4f4a155d0717abd0e4fcd5eada032a27bd40a721f03cb9ea3fa8a389da",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/muse/01_立绘/muse a glimmer.png",
+          "sha256": "f918af404e8adf1b9aaf8162180bcb5c4709f5f4b49e7d65fd7cd7286114450d"
+        },
+        {
+          "path": "角色/muse/01_立绘/muse b glimmer.png",
+          "sha256": "19a075293429310ad1a35a97ab59185a1f26d6fa0bdc12c2f122c90b72e1b277"
+        }
+      ]
+    },
+    {
+      "slug": "nemotron",
+      "name": "Nemotron 娘",
+      "brand": "NVIDIA Nemotron",
+      "summary": "风轮炼金机工师／模块化涡轮架构师；NeMo 模块与曼巴蛇",
+      "preview": "originals/nemotron.jpg",
+      "preview_sha256": "ce18a5a95e10bba4589a6099ba7b17f614dd7975b0b963c5361348543adc44dc",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/nemotron/01_立绘/nemotron a 大.png",
+          "sha256": "0728734c9f00dda4da4d481f8d1bf9cb13e450becb8cfde7dc614987b7925e1e"
+        },
+        {
+          "path": "角色/nemotron/01_立绘/nemotron b 大.png",
+          "sha256": "9bec64e50d67cef020e8238130d7184fd0484220730243e0135c751dfff1e033"
+        }
+      ]
+    },
+    {
+      "slug": "gemma",
+      "name": "Gemma 娘",
+      "brand": "Google DeepMind Gemma",
+      "summary": "透明开源工坊猫／蓝图机能猫；红宝石、开源权重与蓝图网格",
+      "preview": "originals/gemma.jpg",
+      "preview_sha256": "c6d1d878860baa544f144baee105f68167ba18386d90030bc6cdb546a0f3aa2d",
+      "preview_dimensions": [
+        1554,
+        1036
+      ],
+      "source_files": [
+        {
+          "path": "角色/gemma/01_立绘/gemma a 大.png",
+          "sha256": "a72bf37db3d4629ca6c981eef12503968d90585731356d241f6a8d1141eb3c37"
+        },
+        {
+          "path": "角色/gemma/01_立绘/gemma b 大.png",
+          "sha256": "92de2afc15c5a1ce0f4f41fbf41e7cbcb9627c34aeb156d2b98ab9111c35aa4c"
+        }
+      ]
+    }
+  ],
+  "derivatives": [
+    {
+      "slug": "gemini",
+      "name": "Gemini 娘",
+      "summary": "12 档差分 + 1 张家族对比",
+      "upstream_original_design": "ZipZipPipe",
+      "preview": "derivatives/gemini.jpg",
+      "preview_sha256": "e60bf2b3665f5f78f6de37b26143edfc131d9c9e5646f638bf55b28450f9aebd",
+      "preview_dimensions": [
+        1800,
+        330
+      ],
+      "source_file": {
+        "path": "衍生差分区/gemini/02_家族对比图/预览_Gemini十二档全员全家福对比.png",
+        "sha256": "aac62390c9ec30aeed7ea6019f4b571d389005b45ae436d5a1cc69a311b189bb"
+      }
+    },
+    {
+      "slug": "claude",
+      "name": "Claude 娘",
+      "summary": "5 档差分 + 1 张家族对比",
+      "upstream_original_design": "ZipZipPipe",
+      "preview": "derivatives/claude.jpg",
+      "preview_sha256": "bb8cc7c1e2e2bc0bbbd376d1a446017af4aaedbcbc915d801a9920f656284fcc",
+      "preview_dimensions": [
+        1800,
+        736
+      ],
+      "source_file": {
+        "path": "衍生差分区/claude/02_家族对比图/预览_Claude五档并排对比.png",
+        "sha256": "37724f98cd32a697346b0f7ebbfa502320b5f500176e517e7204bc57e7d3c867"
+      }
+    },
+    {
+      "slug": "chatgpt",
+      "name": "GPT 娘",
+      "summary": "4 档差分 + 1 张家族对比",
+      "upstream_original_design": "ZipZipPipe",
+      "preview": "derivatives/chatgpt.jpg",
+      "preview_sha256": "c7a597278ff79b6b4ef75a587691e0464459ea1a413ee1fe62ae018e94bdf5a4",
+      "preview_dimensions": [
+        1800,
+        971
+      ],
+      "source_file": {
+        "path": "衍生差分区/chatgpt/02_家族对比图/预览_GPT四档并排对比.png",
+        "sha256": "68d320390a39b2dceb2f9994249fefe05ab3173a23337dc3c1d2321477947e31"
+      }
+    },
+    {
+      "slug": "qwen",
+      "name": "Qwen 千问娘",
+      "summary": "4 档差分 + 1 张家族对比",
+      "upstream_original_design": "ZipZipPipe",
+      "preview": "derivatives/qwen.jpg",
+      "preview_sha256": "3575afd073c31325281e1898432006c8548a30c20e2a93108c4f96346636433c",
+      "preview_dimensions": [
+        1742,
+        1200
+      ],
+      "source_file": {
+        "path": "衍生差分区/qwen/02_家族对比图/预览_Qwen四档并排对比.png",
+        "sha256": "740ecaff10848dd51b88d25aca4e0083b93206a6433db45f549104e69091a2a1"
+      }
+    },
+    {
+      "slug": "glm",
+      "name": "GLM 智谱娘",
+      "summary": "2 档差分 + 1 张家族对比",
+      "upstream_original_design": "ZipZipPipe",
+      "preview": "derivatives/glm.jpg",
+      "preview_sha256": "48eb1920659ede9debcbd0b81521f398e5bc89c886a397baac9c54bafde78a2e",
+      "preview_dimensions": [
+        1320,
+        1200
+      ],
+      "source_file": {
+        "path": "衍生差分区/glm/02_家族对比图/预览_GLM双档并排对比.png",
+        "sha256": "e3175547fb0419c28cc1adbce22eadbe72ea752cfa1d2abd04f13d39b37b0500"
+      }
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek 娘",
+      "summary": "Flash 档差分",
+      "upstream_original_design": "上善无形 & ZipZipPipe",
+      "preview": "derivatives/deepseek.jpg",
+      "preview_sha256": "5199cba3433c4f2fa7d1cd7e5452c2eb48605c12245bfea87c25f06b178120fc",
+      "preview_dimensions": [
+        900,
+        1200
+      ],
+      "source_file": {
+        "path": "衍生差分区/deepseek/01_差分立绘/deepseek_flash_立绘.png",
+        "sha256": "f487e02e5fd954bc26e95e8a102d2003248093a8ed966776120b6d4c2f7c20c0"
+      }
+    },
+    {
+      "slug": "doubao",
+      "name": "豆包",
+      "summary": "4 档差分 + 1 张家族对比",
+      "upstream_original_design": "独立说明，见上游 doubao/说明.md",
+      "preview": "derivatives/doubao.jpg",
+      "preview_sha256": "db32e09f63e256f507fca781940df62ec3f5fd6e510f207e14b67226f0dbc468",
+      "preview_dimensions": [
+        1800,
+        1148
+      ],
+      "source_file": {
+        "path": "衍生差分区/doubao/02_家族对比图/预览_豆包四档并排对比.png",
+        "sha256": "c051e7e7ef3b5f6c79cf63fc2a5f98df585eb40e5083d187965e4ca30c178495"
+      }
+    }
+  ]
+}

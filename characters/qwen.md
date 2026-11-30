@@ -50,3 +50,21 @@ ZipZipPipe p12／第 13 张，原视频 53 秒可核对：蓝紫长发与编发�
 ## 已发表作品：《AI GIRLS》中的千问篇
 
 **[《千问也有不会的事》](https://www.bilibili.com/video/BV1iKHN6FEpr/)**是萤火之森QWQ 的《AI GIRLS》作品，2026-10-24 发布，画内第 26 话、合集第 27 条。已有指定画面核对：千问坦然承认不会修音响，随后查说明、与室友共同排查并修好；可靠感来自愿意学习与合作，而不是无所不知。详见[该系列实看记录](../research/2026-10-27/AI_GIRLS_YINGHUO_COLLECTION.md#5-千问也有不会的事承认未知仍然可靠)。这些表现属于本系列，不推定为千问的统一性格。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+魔界大小姐兼人偶师方向。
+
+[九角色总入口](culaccino-designs.md#qwen) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino Qwen](../assets/culaccino/2026-11-27-ai-gijinka-designs/qwen-01-dollmaker.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## @甶丶多型号衍生差分（固定版本 9923dd5）
+
+固定上游版本把社区既有形象展开为 **Qwen 四档**。原角色设计来源：ZipZipPipe；改版绘制：@甶丶。它与 @甶丶原创主库分开，完整差分立绘和源 PNG 见[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA)，本库提供可直接浏览的对比预览。
+
+![Qwen 四档对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/qwen.jpg)
+
+[15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

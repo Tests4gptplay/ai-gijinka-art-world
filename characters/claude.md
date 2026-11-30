@@ -59,3 +59,27 @@ Claude、克劳德是基本称呼。“封号、看见中文就封号”的整�
 **风霜秋雨 — [《Claude热唱：您的账号已被封禁》](claude/music/风霜秋雨-您的账号已被封禁.md)**
 
 原视频：[B 站](https://www.bilibili.com/video/BV1Hzpm6hEaY/)。收录的 Claude 主题歌曲，发布时间、制作署名和来源信息保存在 Claude 的音乐目录，来源台账编号 N35。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+四套橙发造型围绕螃蟹吉祥物母题展开。
+
+[九角色总入口](culaccino-designs.md#claude) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino Claude 方案 1](../assets/culaccino/2026-11-27-ai-gijinka-designs/claude-01.png)
+
+![Culaccino Claude 方案 2](../assets/culaccino/2026-11-27-ai-gijinka-designs/claude-02.png)
+
+![Culaccino Claude 方案 3](../assets/culaccino/2026-11-27-ai-gijinka-designs/claude-03.png)
+
+![Culaccino Claude 方案 4](../assets/culaccino/2026-11-27-ai-gijinka-designs/claude-04.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## @甶丶多型号衍生差分（固定版本 9923dd5）
+
+固定上游版本把社区既有形象展开为 **Claude 五档**。原角色设计来源：ZipZipPipe；改版绘制：@甶丶。它与 @甶丶原创主库分开，完整差分立绘和源 PNG 见[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA)，本库提供可直接浏览的对比预览。
+
+![Claude 五档对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/claude.jpg)
+
+[15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

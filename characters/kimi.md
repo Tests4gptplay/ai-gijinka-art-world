@@ -39,3 +39,15 @@ Kimi 是清楚的模型名；星月和夜色是强视觉联想。“温柔、安
 - [《Fate/AGI dawn》OP1（2026-10-02）](https://www.bilibili.com/video/BV1xPam6ZEpc/)：作品简介将 Kimi 与 RWKV 同列 Assassin 阵营。这是该片自己的情节／角色配置（N07）。
 
 来源台账：[N07](../research/2026-10-27/SOURCE_LEDGER.md)。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+校园月兔双马尾版与魔女版两套方向。
+
+[九角色总入口](culaccino-designs.md#kimi) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino Kimi 方案 1](../assets/culaccino/2026-11-27-ai-gijinka-designs/kimi-01-campus.png)
+
+![Culaccino Kimi 方案 2](../assets/culaccino/2026-11-27-ai-gijinka-designs/kimi-02-witch.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。

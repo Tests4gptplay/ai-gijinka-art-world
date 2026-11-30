@@ -25,3 +25,11 @@
 ## 待补
 
 原作者 Q 版、正侧背和更清楚的小件结构待补。本条属于原作者作品的第三方固定归档线索；原站本轮不可达，不将归档描述冒充刚取得的原帖全文。
+
+## @甶丶原创角色库分支（固定版本 9923dd5）
+
+固定版本中，混元娘作为 @甶丶原创主库角色拥有幻想侧 a、科技侧 b、三档立绘、三视图、补充设定、Q 版和头像。下图并排展示两套代表立绘；完整 13 张标准包从[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A7%92%E8%89%B2)进入。
+
+![混元娘幻想侧与科技侧](../assets/fuzhu-ai-chan/9923dd5/originals/hunyuan.jpg)
+
+[15 位原创角色总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

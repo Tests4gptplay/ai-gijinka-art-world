@@ -35,3 +35,21 @@ shuaizenge 固定版本将 p10 标成 Gemini 变体；SelinLee 的固定 manifes
 [《九位 AI 娘化 world.execute(me);》（2026-10-13）](https://www.bilibili.com/video/BV1ARpZ6wEB7/) 与 [GPT-6 Astra 修订版（2026-10-14）](https://www.bilibili.com/video/BV1Qhpy6uE1s/) 的公开简介均列出“豆包”为九位登场形象之一，并列出素材来源（N18–N19）。本条只记录出场名称，不把未逐帧核对的视频画面作为 Pixiv p10 归类的证据。
 
 来源台账：[N18–N19](../research/2026-10-27/SOURCE_LEDGER.md)。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+叼面包、相机与胶片带组成的创作者方向。
+
+[九角色总入口](culaccino-designs.md#seed) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino Seed](../assets/culaccino/2026-11-27-ai-gijinka-designs/seed-01-creator-camera.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## @甶丶多型号衍生差分（固定版本 9923dd5）
+
+固定上游版本把社区既有形象展开为 **豆包四档**。原角色设计来源：按上游豆包独立说明；改版绘制：@甶丶。它与 @甶丶原创主库分开，完整差分立绘和源 PNG 见[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA)，本库提供可直接浏览的对比预览。
+
+![豆包四档对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/doubao.jpg)
+
+[15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)

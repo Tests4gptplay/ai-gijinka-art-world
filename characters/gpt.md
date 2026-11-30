@@ -61,3 +61,21 @@ Astra、Luna、Codex 等名字出现在模型或粉丝语境中，不凭名字�
 **风霜秋雨 — [《ChatGPT热唱：您的账号没有降智》](gpt/music/风霜秋雨-您的账号没有降智.md)**
 
 原视频：[B 站 BV1Mknn6oEPy](https://www.bilibili.com/video/BV1Mknn6oEPy/)。收录的 GPT 主题歌曲，原帖和来源信息保存在 GPT 的音乐目录，来源台账编号 N36。
+
+## Culaccino 独立设计分支（2026-11-27）
+
+友善智慧的精灵形象，带六边形花结、Codex 使魔与简化缎带。
+
+[九角色总入口](culaccino-designs.md#gpt) · [原文](https://zhuanlan.zhihu.com/p/2104255047047685581)
+
+![Culaccino GPT](../assets/culaccino/2026-11-27-ai-gijinka-designs/gpt-01-codex-familiar.png)
+
+本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## @甶丶多型号衍生差分（固定版本 9923dd5）
+
+固定上游版本把社区既有形象展开为 **GPT 四档**。原角色设计来源：ZipZipPipe；改版绘制：@甶丶。它与 @甶丶原创主库分开，完整差分立绘和源 PNG 见[固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898/%E8%A1%8D%E7%94%9F%E5%B7%AE%E5%88%86%E5%8C%BA)，本库提供可直接浏览的对比预览。
+
+![GPT 四档对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/chatgpt.jpg)
+
+[15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)
