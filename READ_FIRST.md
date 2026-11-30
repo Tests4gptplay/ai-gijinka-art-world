@@ -1,12 +1,12 @@
 # 从这里读：AI 娘资料包
 
-更新：2026-11-22。查昵称、对话习惯和互动，先看[社区印象](COMMUNITY_IMPRESSIONS.md)；要画指定形象，先选[作者分支](research/2026-11-22/COMMUNITY_BRANCHES.md)或[人物参考](characters/README.md)。如要画 ZipZipPipe 的 Gemini 4，再进入 [Argon、Carbon、Hydrogen 专项](characters/gemini.md#zipzippipe-的-gemini-4-新设计)。
+更新：2026-11-30。查昵称、对话习惯和互动，先看[社区印象](COMMUNITY_IMPRESSIONS.md)；要画指定形象，先选[作者分支总表](research/2026-11-22/COMMUNITY_BRANCHES.md)、[11 月 30 日新增分支](research/2026-11-30/COMMUNITY_BRANCHES.md)或[人物参考](characters/README.md)。如要画 ZipZipPipe 的 Gemini 4，再进入 [Argon、Carbon、Hydrogen 专项](characters/gemini.md#zipzippipe-的-gemini-4-新设计)。
 
 11 月 16 日的社区增补见[喂饭互动、连载用语与画面样本](research/2026-11-16/COMMUNITY_ADDENDUM.md)及[来源台账](research/2026-11-16/SOURCE_LEDGER.md)。现有版本先看[设定状态快照](research/2026-10-31/CURRENT_SETTING_STATE.md)，新增出处见[中英日韩资料](research/2026-10-31/MULTILINGUAL_RESEARCH.md)与[2026-11-07 台账](research/2026-11-07/SOURCE_LEDGER.md)。11 月 7 日一轮补的是 10 月中下旬起的 [AI 娘账号自主运营与评论区鱼灾](research/2026-11-07/AI_ACCOUNT_WAVE.md)、[中文社区增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md)与[争论记录](research/2026-11-07/ARGUMENTS.md)；没有生成图片。目标是让日常画图、写人设和角色对话先在库内完成查阅，不必每次重新搜索整个圈子。
 
 ## 最短阅读路线
 
-**查这次全库新增：** [衣装与独立素材](research/2026-11-22/VISUAL_ADDENDUM.md) · [社区说法与作品](COMMUNITY_IMPRESSIONS.md) · [冬冰公寓 23 集](research/2026-10-27/AI_RELAY_STATION_APARTMENT.md) · [萤火之森 52 条](research/2026-10-27/AI_GIRLS_YINGHUO_COLLECTION.md) · [华好好过 7 集＋短片](research/2026-11-22/HUA_AI_APARTMENT.md)。三套连载分别索引，不混写剧情。
+**查这次全库新增：** [11 月 30 日来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [官方采用与独立作者分支](research/2026-11-30/COMMUNITY_BRANCHES.md) · [GLM“尾巴装一切”证据链](research/2026-11-30/GLM_TAIL_MEME.md) · [衣装与独立素材](research/2026-11-22/VISUAL_ADDENDUM.md) · [社区说法与作品](COMMUNITY_IMPRESSIONS.md) · [冬冰公寓 23 集](research/2026-10-27/AI_RELAY_STATION_APARTMENT.md) · [萤火之森 52 条](research/2026-10-27/AI_GIRLS_YINGHUO_COLLECTION.md) · [华好好过 7 集＋短片](research/2026-11-22/HUA_AI_APARTMENT.md)。三套连载分别索引，不混写剧情。
 
 **要画谁：** [人物目录](characters/README.md) → 对应人物页 → 页内真实参考图 → [视觉错画对照](VISUAL_REFERENCE_NOTES.md)。
 
@@ -14,7 +14,7 @@
 
 **要做会动的桌宠：** 上面两步完成后读 [动作资料说明](ANIMATION_REFERENCE.md)，区分角色立绘、动作姿势板和实际连续动作。
 
-**要核出处：** [2026-11-07 台账](research/2026-11-07/SOURCE_LEDGER.md)、[2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md)与 [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md)列出题名、日期、作者与读取范围；较早来源保留在 [SOURCES.md](SOURCES.md)。
+**要核出处：** [2026-11-30 台账](research/2026-11-30/SOURCE_LEDGER.md)、[2026-11-07 台账](research/2026-11-07/SOURCE_LEDGER.md)、[2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md)与 [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md)列出题名、日期、作者与读取范围；较早来源保留在 [SOURCES.md](SOURCES.md)。
 
 **要解释“XX 在运营”“评论区鱼灾”“养鱼”：** 读 [AI 娘账号自主运营专题](research/2026-11-07/AI_ACCOUNT_WAVE.md)。这类账号是创作框架，不是角色本人的官方账号。
 
