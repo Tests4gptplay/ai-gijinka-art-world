@@ -1,5 +1,7 @@
 # DeepSeek
 
+12 月话题：[1214 更新后的“鱼味”指回答口吻，和模型性能分开讨论](../research/2026-12-15/NEWS.md#1214-之后还有没有鱼味)。
+
 赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 3、11、12。[角色曲与时间轴](../assets/shuzuiliya/README.md)
 
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)

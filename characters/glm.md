@@ -1,5 +1,7 @@
 # GLM / 智谱 · 黑白、Z 与狐系母题
 
+12 月话题：[12 月两次赠额讨论中，玩家从领鸡蛋聊到互相报信、等鸡蛋](../research/2026-12-15/NEWS.md#从领鸡蛋到等鸡蛋)。
+
 赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 7。[角色曲与时间轴](../assets/shuzuiliya/README.md)
 
 [人物总表](README.md) · [基础来源台账](../research/2026-10-24/SOURCE_LEDGER.md) · [2026-11-30 补充台账](../research/2026-11-30/SOURCE_LEDGER.md)

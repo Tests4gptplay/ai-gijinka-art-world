@@ -1,5 +1,7 @@
 # 社区认识：谁是谁、能接住什么梗、彼此怎样互动
 
+**12 月玩家用语：** 说“小大接入大肥鱼”是在聊订阅里多了模型；“鱼味”说的是回答口吻；问“这周发鸡蛋了吗”是在等额度消息。[事件、原话与二创示例](research/2026-12-15/NEWS.md)
+
 更新：2026-12-15。逐角色外观与资料缺口见 [人物目录](characters/README.md)，新增来源见 [12 月台账](research/2026-12-15/SOURCE_LEDGER.md)和 [2026-11-30 台账](research/2026-11-30/SOURCE_LEDGER.md)，基础编号可在 [2026-10-24 台账](research/2026-10-24/SOURCE_LEDGER.md)直接定位；10 月下旬起的账号运营与评论区现象单列于[当日增补](research/2026-11-07/AI_ACCOUNT_WAVE.md)、[梗与称呼增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md)、[争论记录](research/2026-11-07/ARGUMENTS.md)。
 
 这里记录的是外界印象，不是规定每个角色的真实内心。认识“猫猫”指 Gemini，并不意味着 Gemini 每句话都必须喵；理解 Claude 的封号梗，也不意味着她要真的依据对话语言拒绝聊天。

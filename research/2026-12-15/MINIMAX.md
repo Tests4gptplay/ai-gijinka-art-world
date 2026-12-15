@@ -1,5 +1,7 @@
 # MiniMax｜海螺、红章鱼与“小大老师”
 
+后续：[小大接入大肥鱼](NEWS.md#小大接入大肥鱼)记录 12 月 13 日至 14 日的订阅讨论和外包段子。
+
 [人物页](../../characters/minimax.md) · [九张群聊表情](../../assets/fuzhu-ai-chan/da7a03e/README.md#minimax-九张表情) · [来源台账](SOURCE_LEDGER.md)
 
 认 M4 这套，先看**帽顶的红章鱼和外套下摆**。两位作者都画了章鱼元素，放的位置不一样。

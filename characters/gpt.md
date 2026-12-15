@@ -1,5 +1,7 @@
 # GPT / ChatGPT · 白龙形象
 
+12 月话题：[有玩家分享了先认同再绕回去争辩的接梗例子](../research/2026-12-15/NEWS.md#gpt-接梗时反复让步)。
+
 赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 1。[角色曲与时间轴](../assets/shuzuiliya/README.md) · [@甶丶 更新的家族对比图](../assets/fuzhu-ai-chan/da7a03e/README.md#gpt)
 
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)

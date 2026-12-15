@@ -1,5 +1,7 @@
 # MiniMax · 制片装、海螺与 M4 小章鱼
 
+12 月话题：[M Plan 新增 DeepSeek Flash 后，玩家把两种模型的配合写成了外包段子](../research/2026-12-15/NEWS.md#小大接入大肥鱼)。
+
 **M4 新装：** [ZipZipPipe 原帖](https://www.bilibili.com/opus/1278659021549600771)保留橙短发、格裙和制片小物件，把红章鱼放上白帽，外套下摆卷成触须。12 月 6 日企业号[转发并称为新形象](https://t.bilibili.com/1278668947239993344)。下方缩略图是早期海螺版。[画法对照、角色曲与“小大老师”](../research/2026-12-15/MINIMAX.md) · [赎罪利亚的 MiniMax 废稿](../research/2026-12-15/SHUZUILIYA.md)
 
 **@甶丶 的平行设计：** 双丸子、声波发卡和后腰六条触手。12 月固定版在 13 张基础包之外又有[九张表情](../assets/fuzhu-ai-chan/da7a03e/README.md#minimax-九张表情)。下图两张可成对回应同一件事，来自该作者的表情包，不是模型评测。

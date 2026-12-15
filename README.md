@@ -12,6 +12,7 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 
 | 主题 | 直接看作品与资料 |
 |---|---|
+| [12 月新闻与社区话题](research/2026-12-15/NEWS.md) | 小大接入大肥鱼后，活怎么又到了龙娘手里？另有 1214 的“鱼味”、等鸡蛋、GPT 接梗和紫猫来历讨论 |
 | [MiniMax M4](research/2026-12-15/MINIMAX.md) | [ZipZipPipe 原画](https://www.bilibili.com/opus/1278659021549600771)与[企业号转发](https://t.bilibili.com/1278668947239993344)；海螺、帽顶小章鱼、卷边外套怎么分，以及“小大老师”的角色曲和[九张表情](assets/fuzhu-ai-chan/da7a03e/README.md#minimax-九张表情) |
 | [狐狐和月月](research/2026-12-15/GLM_KIMI.md) | 智谱 GLM 和 Kimi 的玩家昵称、师生梗的现实背景，以及部分玩家怎样把狐狸拜月写成 CP |
 | [赎罪利亚《模型娘物语》](research/2026-12-15/SHUZUILIYA.md) | 17 项逐条直达，另列文心预告和《恋与AGI》；[九首 CC BY 4.0 进行曲和时间轴](assets/shuzuiliya/README.md) |
