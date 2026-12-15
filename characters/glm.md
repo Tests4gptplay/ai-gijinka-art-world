@@ -1,5 +1,7 @@
 # GLM / 智谱 · 黑白、Z 与狐系母题
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 7。[角色曲与时间轴](../assets/shuzuiliya/README.md)
+
 [人物总表](README.md) · [基础来源台账](../research/2026-10-24/SOURCE_LEDGER.md) · [2026-11-30 补充台账](../research/2026-11-30/SOURCE_LEDGER.md)
 
 ![GLM 原作参考缩略图](../assets/references/glm.jpg)
@@ -23,6 +25,8 @@ ZipZipPipe 的 [《万圣节GLM》](https://www.bilibili.com/opus/12646219818582
 **小 ZCode 的独立出场：** 白河豚战士[《glm酱和kimi酱还有小zcode的日常》](https://www.bilibili.com/video/BV1o6yLzKEtH/)把三位分画，GLM 保持深发和 Z 标记，小 ZCode 另穿浅蓝兜帽。只用于这部短片的认人，不当作模型和工具有统一亲缘。[证据范围](../research/2026-11-22/COMMUNITY_BRANCHES.md)
 
 ## 与其他角色
+
+部分玩家叫她“狐狐”，也有人喜欢她与Kimi（月月）的 CP。昵称可以单独用；师生梗和狐狸拜月是不同的创作切入点。[称呼、原作和现实背景](../research/2026-12-15/GLM_KIMI.md)
 
 与 DeepSeek 的优惠竞争、日常拌嘴有作品；与 GPT、DeepSeek 的共同日常也有样本。可以理解互相认识和围绕工作费用开玩笑，不默认谁养谁。[C11、C12]
 
@@ -74,3 +78,9 @@ ZipZipPipe 的 [《万圣节GLM》](https://www.bilibili.com/opus/12646219818582
 ![GLM 双档对比预览](../assets/fuzhu-ai-chan/9923dd5/derivatives/glm.jpg)
 
 [15 位原创角色与 7 个衍生家族总入口](fuzhu-ai-chan-designs.md) · [署名与许可](../assets/fuzhu-ai-chan/9923dd5/LICENSE-NOTICE.md)
+
+## 12 月差分
+
+三档对比：Flash 戴眼罩、5.4 掀眼罩、5.5 摘眼罩。原单图仍有四档。原角色设计 ZipZipPipe，改版绘制 @甶丶。[图版出处及许可](../assets/fuzhu-ai-chan/da7a03e/README.md#glm)
+
+![glm 差分](../assets/fuzhu-ai-chan/da7a03e/glm.png)

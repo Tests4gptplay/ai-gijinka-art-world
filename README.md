@@ -2,13 +2,26 @@
 
 AI 娘二创视觉设定、社区印象与创作参考资料库。
 
-**建立：2026-10-18｜最近更新：2026-12-01｜14 位模型拟人角色资料＋独立原创人物区**
+**建立：2026-10-18｜最近更新：2026-12-15｜14 位模型拟人角色资料＋独立原创人物区**
 
 **许可证：[CC BY-NC-SA 4.0](LICENSE)**（署名、非商业性使用、相同方式共享）。作者与素材来源见 [RIGHTS.md](RIGHTS.md)。
 
 本库整理 AI 娘社区实际流通的称呼、梗、人物印象，以及不同作者的造型和作品。ZipZipPipe 的公开作品是部分角色的选用参考；[11 月 30 日官方采用、独立作者与社区母题](research/2026-11-30/COMMUNITY_BRANCHES.md)和[此前收录的独立设计、桌宠及海外创作](research/2026-11-22/COMMUNITY_BRANCHES.md)按各自出处记录，不需要与同一套立绘相符。角色和故事不按厂商官方与否裁定，也不拼成唯一正史。
 
-## 最新增补（2026-12-01）
+## 最新增补（2026-12-15）
+
+| 主题 | 直接看作品与资料 |
+|---|---|
+| [MiniMax M4](research/2026-12-15/MINIMAX.md) | [ZipZipPipe 原画](https://www.bilibili.com/opus/1278659021549600771)与[企业号转发](https://t.bilibili.com/1278668947239993344)；海螺、帽顶小章鱼、卷边外套怎么分，以及“小大老师”的角色曲和[九张表情](assets/fuzhu-ai-chan/da7a03e/README.md#minimax-九张表情) |
+| [狐狐和月月](research/2026-12-15/GLM_KIMI.md) | 智谱 GLM 和 Kimi 的玩家昵称、师生梗的现实背景，以及部分玩家怎样把狐狸拜月写成 CP |
+| [赎罪利亚《模型娘物语》](research/2026-12-15/SHUZUILIYA.md) | 17 项逐条直达，另列文心预告和《恋与AGI》；[九首 CC BY 4.0 进行曲和时间轴](assets/shuzuiliya/README.md) |
+| [@甶丶 12 月图集](assets/fuzhu-ai-chan/da7a03e/README.md) | 30 张新增 PNG：MiniMax 表情、八位新增人物双形态、MOSS 征集稿和四组差分。[台账](research/2026-12-15/SOURCE_LEDGER.md) · [许可](RIGHTS.md) |
+
+| @甶丶：MiniMax 表情 | GLM 三档 | Kimi K3.1 Pro |
+|---|---|---|
+| [![感觉不如小大](assets/fuzhu-ai-chan/da7a03e/minimax-09.png)](characters/minimax.md) | [![GLM 三档](assets/fuzhu-ai-chan/da7a03e/glm.png)](characters/glm.md) | [![Kimi 乐手](assets/fuzhu-ai-chan/da7a03e/kimi.png)](characters/kimi.md) |
+
+## 上期增补（2026-12-01）
 
 | 新内容 | 本库现在实际提供什么 | 直接入口 |
 |---|---|---|
@@ -37,7 +50,7 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 | 查看已收录的角色歌曲 | [DeepSeek《Let Me Go》](characters/deepseek/music/Let-Me-Go-大肥鱼摸鱼歌.md) · [GPT《您的账号没有降智》](characters/gpt/music/风霜秋雨-您的账号没有降智.md) · [Claude《您的账号已被封禁》](characters/claude/music/风霜秋雨-您的账号已被封禁.md) |
 | 画得像所选角色，不串色串设定 | [视觉基准与错画对照](VISUAL_REFERENCE_NOTES.md) · [换装、工具娘与透明素材](research/2026-11-22/VISUAL_ADDENDUM.md) · [美术语言](ART_DIRECTION.md) |
 | 从立绘制作有真实动作的角色 | [桌宠动作资料说明](ANIMATION_REFERENCE.md) · [创作前核对](GENERATION_CHECKLIST.md) |
-| 查某条结论从哪里来 | [2026-11-30 来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
+| 查某条结论从哪里来 | [2026-12-15 来源台账](research/2026-12-15/SOURCE_LEDGER.md) · [2026-11-30 来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
 | 查梗背后的公司、营销与用户实践 | [真实组织与模型／产品对照、六组梗的现实来源链](research/2026-10-31/REAL_WORLD_MEME_ORIGINS.md) |
 | 查「XX 在运营」账号、评论区鱼灾与养鱼玩法 | [AI 娘账号自主运营与 B 站鱼灾专题](research/2026-11-07/AI_ACCOUNT_WAVE.md) |
 | 查 11 月新梗与称呼 | [中文社区增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md) |

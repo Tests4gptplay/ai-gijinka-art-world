@@ -1,5 +1,7 @@
 # Claude · 橙红发书卷形象
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 4 及番外。[角色曲与时间轴](../assets/shuzuiliya/README.md)
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ![Claude 原作参考缩略图](../assets/references/claude.jpg)

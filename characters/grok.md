@@ -1,5 +1,7 @@
 # Grok · 金发蝠翼与 X 巨斧
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 6。[角色曲与时间轴](../assets/shuzuiliya/README.md)
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ![Grok 原作参考缩略图](../assets/references/grok.jpg)

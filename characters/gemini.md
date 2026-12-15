@@ -1,5 +1,7 @@
 # Gemini · 猫系形象
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 2、13。[角色曲与时间轴](../assets/shuzuiliya/README.md) · [@甶丶 更新的家族对比图](../assets/fuzhu-ai-chan/da7a03e/README.md#gemini)
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ![Gemini 原作参考缩略图](../assets/references/gemini.jpg)

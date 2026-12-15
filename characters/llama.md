@@ -1,5 +1,7 @@
 # Llama · 羊驼母题
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 9。
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ![Llama 归档参考缩略图](../assets/references/llama.webp)

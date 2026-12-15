@@ -1,6 +1,8 @@
 # 从这里读：AI 娘资料包
 
-更新：2026-12-01。查昵称、对话习惯和互动，先看[社区印象](COMMUNITY_IMPRESSIONS.md)；要画指定形象，先选[11 月 30 日官方采用与独立作者分支](research/2026-11-30/COMMUNITY_BRANCHES.md)、[此前作者分支总表](research/2026-11-22/COMMUNITY_BRANCHES.md)或[人物参考](characters/README.md)。如要画 ZipZipPipe 的 Gemini 4，再进入 [Argon、Carbon、Hydrogen 专项](characters/gemini.md#zipzippipe-的-gemini-4-新设计)。
+**12 月查阅：** 画 MiniMax 先看[三个版本对照](research/2026-12-15/MINIMAX.md)，找表情和新立绘看[@甶丶图集](assets/fuzhu-ai-chan/da7a03e/README.md)。写 GLM 和 Kimi，先分清[昵称、师生梗和角色 CP](research/2026-12-15/GLM_KIMI.md)。找赎罪利亚的作品可按[单集](research/2026-12-15/SHUZUILIYA.md)或[音乐](assets/shuzuiliya/README.md)查。[本期出处](research/2026-12-15/SOURCE_LEDGER.md)
+
+更新：2026-12-15。查昵称、对话习惯和互动，先看[社区印象](COMMUNITY_IMPRESSIONS.md)；要画指定形象，先选[11 月 30 日官方采用与独立作者分支](research/2026-11-30/COMMUNITY_BRANCHES.md)、[此前作者分支总表](research/2026-11-22/COMMUNITY_BRANCHES.md)或[人物参考](characters/README.md)。如要画 ZipZipPipe 的 Gemini 4，再进入 [Argon、Carbon、Hydrogen 专项](characters/gemini.md#zipzippipe-的-gemini-4-新设计)。
 
 ## 11 月 30 日新增，按要找的内容进入
 

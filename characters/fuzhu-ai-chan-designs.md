@@ -1,5 +1,7 @@
 # @甶丶 AI 娘角色库人物索引
 
+**12 月 15 日增补：[23 位原创角色、8 个衍生家族的固定版本与 30 张新增图片](../assets/fuzhu-ai-chan/da7a03e/README.md)**。新增 Mercury、Amazon Ergo、HappyWan、MiniCPM、Qoder、南北阁、Hermes 和 Nano Banana，另有 MiniMax 群聊表情、MOSS 征集稿和 GLM、Kimi、Gemini、GPT 差分。下文保留 9923dd5 版。
+
 [人物总表](README.md) · [本地可视图库](../assets/fuzhu-ai-chan/9923dd5/README.md) · [机器清单](../assets/fuzhu-ai-chan/9923dd5/manifest.json) · [固定上游版本](https://github.com/fuzhu-ai-chan/ai-chan-designs/tree/9923dd517c6e1afddef1e831f4bfb8130fbbe898)
 
 固定版本收录 15 位由 @甶丶 原创设计的 AI 娘主库（203 张物料），以及与原创主库严格分开的 7 个社区既有角色衍生家族（38 张物料）。本页直接展示每位原创角色的幻想侧 a／科技侧 b 代表立绘，以及衍生家族的并排对比。

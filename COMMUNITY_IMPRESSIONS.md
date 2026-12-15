@@ -1,6 +1,6 @@
 # 社区认识：谁是谁、能接住什么梗、彼此怎样互动
 
-更新：2026-11-30。逐角色外观与资料缺口见 [人物目录](characters/README.md)，新增来源见 [2026-11-30 台账](research/2026-11-30/SOURCE_LEDGER.md)，基础编号可在 [2026-10-24 台账](research/2026-10-24/SOURCE_LEDGER.md)直接定位；10 月下旬起的账号运营与评论区现象单列于[当日增补](research/2026-11-07/AI_ACCOUNT_WAVE.md)、[梗与称呼增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md)、[争论记录](research/2026-11-07/ARGUMENTS.md)。
+更新：2026-12-15。逐角色外观与资料缺口见 [人物目录](characters/README.md)，新增来源见 [12 月台账](research/2026-12-15/SOURCE_LEDGER.md)和 [2026-11-30 台账](research/2026-11-30/SOURCE_LEDGER.md)，基础编号可在 [2026-10-24 台账](research/2026-10-24/SOURCE_LEDGER.md)直接定位；10 月下旬起的账号运营与评论区现象单列于[当日增补](research/2026-11-07/AI_ACCOUNT_WAVE.md)、[梗与称呼增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md)、[争论记录](research/2026-11-07/ARGUMENTS.md)。
 
 这里记录的是外界印象，不是规定每个角色的真实内心。认识“猫猫”指 Gemini，并不意味着 Gemini 每句话都必须喵；理解 Claude 的封号梗，也不意味着她要真的依据对话语言拒绝聊天。
 
@@ -17,7 +17,8 @@
 | Claude | Claude／克劳德；“又要封号”“中文界面封号”等整活印象 | C08、C09；不是现实服务封号事实或角色必须执行的行为 |
 | GLM | 智谱娘、GLM、狐系称呼；免费 Token 被叫作“赛博鸡蛋”；蓬松大尾巴被多位作者写成能藏糖果和小物的“次元口袋” | C10、C11；[鸡蛋梗 G04–G09](research/2026-10-31/GLM_EGG_MEME.md)与[尾巴收纳 T01–T06](research/2026-11-30/GLM_TAIL_MEME.md)分开取证，后者是正在形成的二创母题，不是官方设定 |
 | Qwen | 千问、Qwen；“千问大小姐”已被千问官方账号公开采用 | C13、C14、Q01；不直接补财富、家世、固定脾气或唯一图版 |
-| MiniMax | MiniMax；“海螺娘／海螺姑娘”有作品线索 | C15、C06；尚不把有限用例当所有作品唯一名称 |
+| MiniMax | 海螺娘、海螺姑娘；12 月 M4 作品中也叫“小大”“小大老师”“小章鱼” | C15、C06；[两首歌、章鱼账号与群聊表情](research/2026-12-15/MINIMAX.md)。官号转发新形象不等于官定昵称 |
+| GLM 与 Kimi | 狐狐指 GLM，月月指 Kimi。既可分叫，也有人连称“狐狐月月” | [部分玩家的 CP 用法](research/2026-12-15/GLM_KIMI.md)借创始人的本科科研师生关系接梗，也有狐狸拜月的写法。叫昵称本身不表示配对 |
 | Grok、Kimi、Llama、Seed、Mistral、混元、MiMo | 基本名字和本库各自外观可以帮助认人 | 固定人格和关系的证据较薄，不为表格完整而补造 |
 
 补充：Gemini 的“美国豆包”在微博与 V2EX 有中文使用者的自然用例，既有对幻觉／迎合的吐槽，也有大众助手的类比；《AI GIRLS》早餐店篇简介已采用。它不是公司归属或统一能力定论。[来源 CN01](research/2026-10-31/MULTILINGUAL_RESEARCH.md#cn01gemini美国豆包的使用语境)

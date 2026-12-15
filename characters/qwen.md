@@ -1,5 +1,7 @@
 # Qwen / 千问 · 折扇与中式衣裙
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 5。[角色曲与时间轴](../assets/shuzuiliya/README.md)
+
 [人物总表](README.md) · [基础来源台账](../research/2026-10-24/SOURCE_LEDGER.md) · [2026-11-30 补充台账](../research/2026-11-30/SOURCE_LEDGER.md)
 
 ![Qwen 原作参考缩略图](../assets/references/qwen.jpg)

@@ -1,5 +1,7 @@
 # Kimi · 银白发与夜蓝星月
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 8。[角色曲与时间轴](../assets/shuzuiliya/README.md)
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ![Kimi 原作参考缩略图](../assets/references/kimi.jpg)
@@ -23,6 +25,8 @@ Kimi 是清楚的模型名；星月和夜色是强视觉联想。“温柔、安
 **新版本使用印象：** K3.1 Pro 的 Highspeed 讨论常把快慢与额度放在一起；有人接活很快就看到额度告警，也有人觉得速度并不快。可以把任务中看表、换挡写成情境，不固化为统一性格。[U04](../research/2026-11-22/COMMUNITY_USAGE.md#u04--kimi-highspeed速度期待与额度焦虑)
 
 ## 与其他角色
+
+部分玩家叫她“月月”，也有人喜欢她与智谱 GLM（狐狐）的 CP。昵称可以单独用；师生梗和狐狸拜月是不同的创作切入点。[称呼、原作和现实背景](../research/2026-12-15/GLM_KIMI.md)
 
 原视频属于共同角色集合，不由此推定与 GPT 是姐妹、与某人固定成对，或在某所学院有确定职位。关系证据不足部分留空。
 
@@ -51,3 +55,9 @@ Kimi 是清楚的模型名；星月和夜色是强视觉联想。“温柔、安
 ![Culaccino Kimi 方案 2](../assets/culaccino/2026-11-27-ai-gijinka-designs/kimi-02-witch.png)
 
 本节记录作者独立演绎，不把其中服装、道具或故事扩写成全社区统一设定。
+
+## 12 月差分
+
+K3.1 Pro 月之暗面乐手，交响礼服版。原角色设计 ZipZipPipe，改版绘制 @甶丶。[图版出处及许可](../assets/fuzhu-ai-chan/da7a03e/README.md#kimi)
+
+![kimi 差分](../assets/fuzhu-ai-chan/da7a03e/kimi.png)

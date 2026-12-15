@@ -1,5 +1,7 @@
 # Seed／豆包 · 同人形象与品牌头像分开
 
+赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 10。
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ![本库采用的 Seed／豆包同人参考](../assets/references/doubao.webp)

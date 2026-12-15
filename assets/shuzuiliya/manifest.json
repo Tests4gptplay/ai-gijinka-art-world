@@ -1,0 +1,109 @@
+{
+  "artist": "赎罪利亚",
+  "tools": "Claude Opus 5.5 / Fable 5.2",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+  "change": "来自 Apre-Sunday 8 的 Commons 分轨；本站只改文件名，未转码。",
+  "tracks": [
+    {
+      "file": "01-gemini.opus",
+      "title": "基米进行曲 Gemini娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "0:00",
+      "archive": "https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E7%B1%B3%E8%BF%9B%E8%A1%8C%E6%9B%B2_Gemini%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 2214775,
+      "sha1": "9b520c4585a78e4456285b0dd5faa0666ac21e91",
+      "sha256": "e525799c716619d3774945743db77706aaee7d1e64c81814e71e3b669781b586"
+    },
+    {
+      "file": "02-gpt.opus",
+      "title": "星乃进行曲 GPT娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "1:54",
+      "archive": "https://commons.wikimedia.org/wiki/File:%E6%98%9F%E4%B9%83%E8%BF%9B%E8%A1%8C%E6%9B%B2_GPT%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 2279086,
+      "sha1": "5f67991e8ddd571dcec100a87ff4aec769655b49",
+      "sha256": "d1c9d82a1b900b8f3a824dce3dd5ed1a22b8b3d22f4fb7eb6735ebb808f2f3d0"
+    },
+    {
+      "file": "03-deepseek.opus",
+      "title": "鲸鱼进行曲 DeepSeek娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "3:48",
+      "archive": "https://commons.wikimedia.org/wiki/File:%E9%B2%B8%E9%B1%BC%E8%BF%9B%E8%A1%8C%E6%9B%B2_DeepSeek%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 2057891,
+      "sha1": "7f104c403ca235fe6eaa222aac67649aaa95e659",
+      "sha256": "eea2bc587034b1dd49fcca82f278db23b1933da7a88998ae5bd5d208b9850389"
+    },
+    {
+      "file": "04-liang-wenfeng.opus",
+      "title": "梁文锋进行曲 DeepSeek创始人.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "5:46",
+      "archive": "https://commons.wikimedia.org/wiki/File:%E6%A2%81%E6%96%87%E9%94%8B%E8%BF%9B%E8%A1%8C%E6%9B%B2_DeepSeek%E5%88%9B%E5%A7%8B%E4%BA%BA.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 1743737,
+      "sha1": "4ed647e786ae238ddac5dc4e35a44a4979d6238e",
+      "sha256": "9354828037d3d44ac869b629d4597a8f455f48cc1052ef9b18607c789ec071c3"
+    },
+    {
+      "file": "05-claude.opus",
+      "title": "克劳德进行曲 Claude娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "7:29",
+      "archive": "https://commons.wikimedia.org/wiki/File:%E5%85%8B%E5%8A%B3%E5%BE%B7%E8%BF%9B%E8%A1%8C%E6%9B%B2_Claude%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 2024721,
+      "sha1": "4ad9c2ec94dac259fd9da9cca49058370fe64eff",
+      "sha256": "876c03e148f571bf3b9e7dc3c62ef007c4a0449397d5aaa63142c3332abdb9d3"
+    },
+    {
+      "file": "06-qwen.opus",
+      "title": "千问进行曲 Qwen娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "9:25",
+      "archive": "https://commons.wikimedia.org/wiki/File:%E5%8D%83%E9%97%AE%E8%BF%9B%E8%A1%8C%E6%9B%B2_Qwen%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 2141863,
+      "sha1": "77434bb054275b4a73139713b8771958a8c7d10a",
+      "sha256": "1bd9681ca1c7fcd7378782fa451923e7c59cb5a4798b2fb9ee2c3e44d2090596"
+    },
+    {
+      "file": "07-grok.opus",
+      "title": "Grok进行曲 Grok娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "11:21",
+      "archive": "https://commons.wikimedia.org/wiki/File:Grok%E8%BF%9B%E8%A1%8C%E6%9B%B2_Grok%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 2037318,
+      "sha1": "c138b3bceacf950f5df8b6ce557e370fee691d9b",
+      "sha256": "b44e790bbde6b30802fe670d506e9d0219064a2501e2d7f82e29ac1ddd352a32"
+    },
+    {
+      "file": "08-glm.opus",
+      "title": "GLM进行曲 GLM娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "13:15",
+      "archive": "https://commons.wikimedia.org/wiki/File:GLM%E8%BF%9B%E8%A1%8C%E6%9B%B2_GLM%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 2155912,
+      "sha1": "e1b5a37645654cf9517ede9b895b6f9c4b58f2fb",
+      "sha256": "2bef5bfa94e4d9ab18ba0206c6fcc3a2fb0bde4dfa6a7cd0d2912eb114647949"
+    },
+    {
+      "file": "09-kimi.opus",
+      "title": "Kimi进行曲 Kimi娘.opus",
+      "origin": "https://www.bilibili.com/video/BV1sby6zDEKY/",
+      "start": "15:10",
+      "archive": "https://commons.wikimedia.org/wiki/File:Kimi%E8%BF%9B%E8%A1%8C%E6%9B%B2_Kimi%E5%A8%98.opus",
+      "uploader": "Apre-Sunday 8",
+      "bytes": 1873749,
+      "sha1": "b1a5d4a708a3659078d8ac05b3db4c515d9290cd",
+      "sha256": "4795ef49271f0bbccf33fc9ccd75c85fc5f20e739f9ed9ef68f6c16d10beaa8e"
+    }
+  ]
+}

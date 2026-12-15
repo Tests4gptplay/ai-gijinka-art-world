@@ -1,5 +1,13 @@
 # 许可证与作者署名
 
+## 12 月 15 日新增素材
+
+- [@甶丶 30 张 PNG](assets/fuzhu-ai-chan/da7a03e/README.md)：26 张原创主库图片署 @甶丶；GLM、Kimi、Gemini、GPT 四张衍生图署原角色设计 ZipZipPipe、改版绘制 @甶丶。仅重命名，依 CC BY-NC-SA 4.0 收录。[上游分区许可和豁免](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/da7a03eb53b8858ae84f9a8beb15ad84b4ad6ec8/版权与授权.md) · [指纹清单](assets/fuzhu-ai-chan/da7a03e/manifest.json)
+- [赎罪利亚九首进行曲](assets/shuzuiliya/README.md)单独适用 **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)**，不是本库的 NC-SA 条款。依据[原视频音乐授权](https://www.bilibili.com/video/BV1sby6zDEKY/)，署名赎罪利亚、附许可链接并说明修改。分轨由 Apre-Sunday 8 上传至 Wikimedia Commons，本库未转码。[分轨清单](assets/shuzuiliya/manifest.json)
+- ZipZipPipe 的 [M4 插画](https://www.bilibili.com/opus/1278659021549600771)、企业号转发、狐月作品及《模型娘物语》视频只收链接与资料摘要。企业号转发不视为授予插画转载权，音乐许可也不涵盖画面。
+
+## 仓库通用条款
+
 本仓库采用 **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International（CC BY-NC-SA 4.0，知识共享 署名—非商业性使用—相同方式共享 4.0 国际）**。
 
 - [许可证全文](LICENSE)
