@@ -1,5 +1,7 @@
 # Qwen / 千问 · 折扇与中式衣裙
 
+@甶丶 12 月下旬更新：[四档衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#qwen)，原角色设计仍署 ZipZipPipe，非原作者正式更新。
+
 赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 5。[角色曲与时间轴](../assets/shuzuiliya/README.md)
 
 [人物总表](README.md) · [基础来源台账](../research/2026-10-24/SOURCE_LEDGER.md) · [2026-11-30 补充台账](../research/2026-11-30/SOURCE_LEDGER.md)

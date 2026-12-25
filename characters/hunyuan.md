@@ -1,5 +1,7 @@
 # 混元 / Hunyuan · 黑发红围巾
 
+另有 @甶丶 独立原创企鹅系混元新版：[小档双形态](../assets/fuzhu-ai-chan/7615428/README.md#原创旧角色新版)，不替换本页 ZipZipPipe 基准。
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ## 直接定位参考

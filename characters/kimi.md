@@ -1,5 +1,7 @@
 # Kimi · 银白发与夜蓝星月
 
+@甶丶 12 月下旬更新：[双档衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#kimi)，原角色设计仍署 ZipZipPipe，非原作者正式更新。
+
 赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 8。[角色曲与时间轴](../assets/shuzuiliya/README.md)
 
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)

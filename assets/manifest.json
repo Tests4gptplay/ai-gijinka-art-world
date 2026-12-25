@@ -4,7 +4,7 @@
   "archive_root": ".",
   "repository": "Tests4gptplay/ai-gijinka-art-world",
   "branch": "main",
-  "updated_date": "2026-12-01",
+  "updated_date": "2026-12-25",
   "repository_license": "CC-BY-NC-SA-4.0",
   "repository_license_file": "LICENSE",
   "scope": "attributed_noncommercial_reference_archive",
@@ -382,6 +382,22 @@
       "local_images": 22,
       "holding": "derived JPEG web previews from fixed upstream source files",
       "rights": "CC BY-NC-SA 4.0; attribute @甶丶 and applicable upstream character designers"
+    },
+    {
+      "id": "fuzhu-ai-chan-da7a03e",
+      "manifest": "assets/fuzhu-ai-chan/da7a03e/manifest.json",
+      "gallery": "assets/fuzhu-ai-chan/da7a03e/README.md",
+      "local_images": 30,
+      "holding": "fixed upstream PNG images",
+      "rights": "CC BY-NC-SA 4.0; attribute @甶丶 and applicable original character designers"
+    },
+    {
+      "id": "fuzhu-ai-chan-7615428",
+      "manifest": "assets/fuzhu-ai-chan/7615428/manifest.json",
+      "gallery": "assets/fuzhu-ai-chan/7615428/README.md",
+      "local_images": 34,
+      "holding": "byte-identical source PNG images, six holiday skins and selected current originals and derivative families",
+      "rights": "CC BY-NC-SA 4.0; attribute @甶丶 and, for derivative figures, ZipZipPipe"
     }
   ]
 }

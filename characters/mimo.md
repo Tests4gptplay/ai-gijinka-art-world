@@ -1,5 +1,7 @@
 # MiMo · 甶丶的橙黑兔元素设计
 
+甶丶 2026 圣诞款：[拆封惊喜礼盒及暖炉热可可夜](../assets/fuzhu-ai-chan/7615428/README.md#圣诞限定六张)。两款与常规立绘分开保留。
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ## 直接定位参考

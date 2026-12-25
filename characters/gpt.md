@@ -1,5 +1,7 @@
 # GPT / ChatGPT · 白龙形象
 
+@甶丶 12 月下旬更新：[五档衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#gpt)，原角色设计仍署 ZipZipPipe，非原作者正式更新。[可灵 4.5 新作](../research/2026-12-25/NEWS.md#可灵-45-与-ai-娘动画)。
+
 12 月话题：[有玩家分享了先认同再绕回去争辩的接梗例子](../research/2026-12-15/NEWS.md#gpt-接梗时反复让步)。
 
 赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 1。[角色曲与时间轴](../assets/shuzuiliya/README.md) · [@甶丶 更新的家族对比图](../assets/fuzhu-ai-chan/da7a03e/README.md#gpt)

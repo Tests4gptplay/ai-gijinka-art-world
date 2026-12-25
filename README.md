@@ -2,13 +2,26 @@
 
 AI 娘二创视觉设定、社区印象与创作参考资料库。
 
-**建立：2026-10-18｜最近更新：2026-12-15｜14 位模型拟人角色资料＋独立原创人物区**
+**建立：2026-10-18｜最近更新：2026-12-25｜14 位模型拟人角色资料＋独立原创人物区**
 
 **许可证：[CC BY-NC-SA 4.0](LICENSE)**（署名、非商业性使用、相同方式共享）。作者与素材来源见 [RIGHTS.md](RIGHTS.md)。
 
 本库整理 AI 娘社区实际流通的称呼、梗、人物印象，以及不同作者的造型和作品。ZipZipPipe 的公开作品是部分角色的选用参考；[11 月 30 日官方采用、独立作者与社区母题](research/2026-11-30/COMMUNITY_BRANCHES.md)和[此前收录的独立设计、桌宠及海外创作](research/2026-11-22/COMMUNITY_BRANCHES.md)按各自出处记录，不需要与同一套立绘相符。角色和故事不按厂商官方与否裁定，也不拼成唯一正史。
 
-## 最新增补（2026-12-15）
+## 最新增补（2026-12-25）
+
+| 主题 | 直接看作品与资料 |
+|---|---|
+| [圣诞限定与新版立绘](assets/fuzhu-ai-chan/7615428/README.md) | @甶丶 六张节日皮肤，Kling、ACE Music、Flux 新人，以及更新的原创和差分图。34 张 PNG 原样存档 |
+| [鲸歌：跨圈传播](research/2026-12-25/NEWS.md#鲸歌跨圈传播案例) | 《机动战队大作战》角色上线与大肥鱼的玩家联想 |
+| [可灵 4.5：AI 娘动作与日常短片](research/2026-12-25/NEWS.md#可灵-45-与-ai-娘动画) | 两条作者标明采用 4.5 的原投稿入口，区分制作模型与剧情角色 |
+| [本期来源台账](research/2026-12-25/SOURCE_LEDGER.md) | 逐条出处、读取范围与许可 |
+
+| Muse 圣夜礼单大审官 | MiMo 拆封惊喜礼盒 | Flux 雪夜流影快门 |
+|---|---|---|
+| [![Muse](assets/fuzhu-ai-chan/7615428/christmas/muse-gift-list.png)](assets/fuzhu-ai-chan/7615428/README.md#圣诞限定六张) | [![MiMo](assets/fuzhu-ai-chan/7615428/christmas/mimo-gift-box.png)](assets/fuzhu-ai-chan/7615428/README.md#圣诞限定六张) | [![Flux](assets/fuzhu-ai-chan/7615428/christmas/flux-camera.png)](assets/fuzhu-ai-chan/7615428/README.md#圣诞限定六张) |
+
+## 12 月 15 日增补
 
 | 主题 | 直接看作品与资料 |
 |---|---|
@@ -51,7 +64,7 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 | 查看已收录的角色歌曲 | [DeepSeek《Let Me Go》](characters/deepseek/music/Let-Me-Go-大肥鱼摸鱼歌.md) · [GPT《您的账号没有降智》](characters/gpt/music/风霜秋雨-您的账号没有降智.md) · [Claude《您的账号已被封禁》](characters/claude/music/风霜秋雨-您的账号已被封禁.md) |
 | 画得像所选角色，不串色串设定 | [视觉基准与错画对照](VISUAL_REFERENCE_NOTES.md) · [换装、工具娘与透明素材](research/2026-11-22/VISUAL_ADDENDUM.md) · [美术语言](ART_DIRECTION.md) |
 | 从立绘制作有真实动作的角色 | [桌宠动作资料说明](ANIMATION_REFERENCE.md) · [创作前核对](GENERATION_CHECKLIST.md) |
-| 查某条结论从哪里来 | [2026-12-15 来源台账](research/2026-12-15/SOURCE_LEDGER.md) · [2026-11-30 来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
+| 查某条结论从哪里来 | [2026-12-25 来源台账](research/2026-12-25/SOURCE_LEDGER.md) · [2026-12-15 来源台账](research/2026-12-15/SOURCE_LEDGER.md) · [2026-11-30 来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
 | 查梗背后的公司、营销与用户实践 | [真实组织与模型／产品对照、六组梗的现实来源链](research/2026-10-31/REAL_WORLD_MEME_ORIGINS.md) |
 | 查「XX 在运营」账号、评论区鱼灾与养鱼玩法 | [AI 娘账号自主运营与 B 站鱼灾专题](research/2026-11-07/AI_ACCOUNT_WAVE.md) |
 | 查 11 月新梗与称呼 | [中文社区增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md) |
@@ -63,6 +76,8 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 **视频制作方法：** [高品质 AI 辅助视频与 MV 制作方案库](video-production/README.md)保留现有制作路线、案例和待实验方案；资料收录不表示相关路线都已完成成片验收。
 
 ## 近期更新
+
+2026-12-25 圣诞增补：[六张限定皮肤及 34 张新增原图](assets/fuzhu-ai-chan/7615428/README.md)；[鲸歌的玩家联想与可灵 4.5 原投稿](research/2026-12-25/NEWS.md)；[来源台账](research/2026-12-25/SOURCE_LEDGER.md)。
 
 2026-11-30 至 12-01 社区增补：确认千问认证账号公开采用“千问大小姐”；把 Culaccino 九角色的 19 张完整设计图做成[本库人物图集](characters/culaccino-designs.md)并写入九个人物页；把 @甶丶 ai-chan-designs 固定版本的 15 位原创角色和 7 个衍生家族做成[本地可视索引](characters/fuzhu-ai-chan-designs.md)，同时保留源文件指纹、署名链和许可；以六组材料整理 GLM“尾巴装一切”的跨作者复现。详见[社区分支补充](research/2026-11-30/COMMUNITY_BRANCHES.md)、[GLM 专题](research/2026-11-30/GLM_TAIL_MEME.md)和[来源台账](research/2026-11-30/SOURCE_LEDGER.md)。
 

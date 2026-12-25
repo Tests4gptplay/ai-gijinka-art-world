@@ -2,10 +2,11 @@
 
 另有[赎罪利亚九首进行曲](shuzuiliya/README.md)（Opus，CC BY 4.0），不计入图片数。
 
-本目录当前提供 **86 张可直接在 GitHub 浏览的图片**。不同来源分开维护授权、原文件或预览说明和机器清单。
+本目录当前提供 **120 张可直接在 GitHub 浏览的图片**。不同来源分开维护授权、原文件或预览说明和机器清单。
 
 | 集合 | 数量 | 本库保存形式 | 入口 |
 |---|---:|---|---|
+| @甶丶 圣诞及 12 月下旬增补 | 34 | 六张限定皮肤、新人物、旧角色新版及差分原 PNG | [图库](fuzhu-ai-chan/7615428/README.md) · [清单](fuzhu-ai-chan/7615428/manifest.json) |
 | @甶丶 12 月增补 | 30 | 9 张 MiniMax 表情、16 张新人物立绘、MOSS 征集稿、4 张差分图 | [图库](fuzhu-ai-chan/da7a03e/README.md) · [清单](fuzhu-ai-chan/da7a03e/manifest.json) |
 | 既有 ZipZipPipe／DeepSeek 参考 | 15 | 12 张技术预览 + 3 张原内容 DeepSeek 参考图 | [下方说明](#deepseek-长短裙参考图) · [manifest.json](manifest.json) |
 | Culaccino 九角色设计 | 19 | 原文完整 PNG | [图库](culaccino/2026-11-27-ai-gijinka-designs/README.md) · [清单](culaccino/2026-11-27-ai-gijinka-designs/manifest.json) |

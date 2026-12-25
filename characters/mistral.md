@@ -1,5 +1,7 @@
 # Mistral · 红帽、M 与法棍剑
 
+@甶丶 12 月下旬更新：[双档衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#mistral)，原角色设计仍署 ZipZipPipe，非原作者正式更新。
+
 [人物总表](README.md) · [来源台账](../research/2026-10-24/SOURCE_LEDGER.md)
 
 ## 直接定位参考
