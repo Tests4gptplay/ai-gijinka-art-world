@@ -1,5 +1,7 @@
 # 人物资料入口
 
+[12 月新话题](../research/2026-12-25/NEWS.md)：Gemini 猫娘主题与员工个人接梗、Claude 金毛比喻、千问大小姐入驻 App。另有 [NekoGravity 可直接浏览的八款主题图鉴](../assets/neko-gravity/ed48527/README.md)，独立作者作品，不替换人物视觉基准。
+
 **2026-12-25：** [圣诞限定及新版立绘](../assets/fuzhu-ai-chan/7615428/README.md)新增 Kling、ACE Music、Flux 三位 @甶丶 独立原创角色及多个新版差分。[鲸歌与可灵 4.5 作品](../research/2026-12-25/NEWS.md)另列为跨圈传播和独立短片，不替换下列 14 位视觉基准。
 
 [12 月角色话题](../research/2026-12-15/NEWS.md)：小大和大肥鱼、玩家等 GLM 发蛋、GPT 接梗、Gemini 紫猫。

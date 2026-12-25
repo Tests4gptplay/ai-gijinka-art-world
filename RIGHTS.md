@@ -2,6 +2,8 @@
 
 ## 12 月 25 日新增素材
 
+- [NekoGravity 图鉴](assets/neko-gravity/ed48527/README.md)：作者 zavierd／NekoGravity Contributors 明确以 MIT 发布项目、代码及原画，主题图鉴注明 MIT；两张原 PNG 原样收录，保留[完整 MIT 许可及版权声明](assets/neko-gravity/ed48527/LICENSE)和[指纹清单](assets/neko-gravity/ed48527/manifest.json)，不改为本库的 NC-SA。Orange Orca 的主题配置与 SVG 动画 MIT，原画和壁纸按作者 README 标为 CC BY-NC-SA 4.0、个人主题使用；仅链接，不复制。Zane 复刻及极其猫项目亦只记作品链接；Google 员工演示、Qwen App、Claude 访谈及其他帖子不复制图像或视频。
+
 - [@甶丶 v1.57 图库](assets/fuzhu-ai-chan/7615428/README.md)的 34 张 PNG 均为固定上游原样文件，按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 收录，仅改路径与文件名；[Git Blob 指纹及完整源清单](assets/fuzhu-ai-chan/7615428/manifest.json)。
 - 六张圣诞皮肤以及 Kling、ACE Music、Flux、混元、LongCat、Muse 新图，属 @甶丶 原创主库设计；节日皮肤继承源分区授权。原作者有权许可的原创图适用其公开声明的个人非商单基础激励豁免及书面商业授权通道；详见 [固定授权原文](https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/7615428236acfcd97d48d8b7c5c3f3ecb3f7198b/%E7%89%88%E6%9D%83%E4%B8%8E%E6%8E%88%E6%9D%83.md)。衍生 GPT、Gemini、Claude、Qwen、Kimi、Mistral 需保留 ZipZipPipe 原设计及 @甶丶 改版署名，依 NC-SA，不适用商业豁免。
 - 「鲸歌」画师 ATDAN；游戏公告、PTT 讨论和两条可灵短片均仅收链接及事实摘要，不复制游戏图、视频或音频，不推定授权或官方联动。

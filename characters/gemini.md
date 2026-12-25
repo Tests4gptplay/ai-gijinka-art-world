@@ -1,5 +1,7 @@
 # Gemini · 猫系形象
 
+**12 月 25 日增补：** [Antigravity 猫娘主题与员工个人参与](../research/2026-12-25/NEWS.md#antigravity-猫娘主题)；[八套 NekoGravity 主题图鉴](../assets/neko-gravity/ed48527/README.md)；[圣诞额外重置](../research/2026-12-25/NEWS.md#圣诞赠额与哈基米新梗)。官方支持自定义主题，部分 Google 工程／研究人员个人接梗，不等于官方确定 Gemini 角色形象。不同作者的猫娘主题与 ZipZipPipe 原设分别使用。
+
 @甶丶 12 月下旬更新：[十四档及新款衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#gemini)，原角色设计仍署 ZipZipPipe，非原作者正式更新。
 
 12 月话题：[“哈基米”可以联想到猫，但谐音解释不了紫色的来历](../research/2026-12-15/NEWS.md#哈基米能解释猫能解释紫色吗)。

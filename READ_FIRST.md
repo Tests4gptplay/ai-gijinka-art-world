@@ -1,5 +1,7 @@
 # 从这里读：AI 娘资料包
 
+**新话题：** [Antigravity 猫娘主题](research/2026-12-25/NEWS.md#antigravity-猫娘主题)（含员工个人参与与社区复刻）、[NekoGravity 图鉴](assets/neko-gravity/ed48527/README.md)、[圣诞赠额](research/2026-12-25/NEWS.md#圣诞赠额与哈基米新梗)、[Claude 金毛比喻](research/2026-12-25/NEWS.md#claude-金毛比喻)、[千问大小姐入驻 App](research/2026-12-25/NEWS.md#千问大小姐正式入驻-app)。
+
 **圣诞节新增（2026-12-25）：** [六款圣诞皮肤与新版角色原图](assets/fuzhu-ai-chan/7615428/README.md) · [鲸歌跨圈传播和两条可灵 4.5 短片](research/2026-12-25/NEWS.md) · [完整来源台账](research/2026-12-25/SOURCE_LEDGER.md)。从图集中直接选角色和换装版本，不混淆独立作者。
 
 **查新闻和新梗：** [12 月社区话题](research/2026-12-15/NEWS.md)从产品变化追到玩家说法与二创，按具体作品和讨论串查证。

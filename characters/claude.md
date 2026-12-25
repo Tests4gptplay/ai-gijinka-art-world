@@ -1,5 +1,7 @@
 # Claude · 橙红发书卷形象
 
+**12 月新比喻：** Dario Amodei 在公开访谈以金毛犬比喻 Claude 的友善、忠诚与完成任务后期待认可，已有独立文本回应使用 Woofy 昵称。[访谈及接梗](../research/2026-12-25/NEWS.md#claude-金毛比喻)。这是外界比喻，不替换原有 Claude 大小姐视觉，也不是全社区统一性格。
+
 @甶丶 12 月下旬更新：[五档衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#claude)，原角色设计仍署 ZipZipPipe，非原作者正式更新。[可灵 4.5 新作](../research/2026-12-25/NEWS.md#可灵-45-与-ai-娘动画)。
 
 赎罪利亚[《模型娘物语》](../research/2026-12-15/SHUZUILIYA.md)：编号 4 及番外。[角色曲与时间轴](../assets/shuzuiliya/README.md)

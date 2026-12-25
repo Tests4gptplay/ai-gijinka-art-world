@@ -1,0 +1,23 @@
+{
+  "source_repository": "zavierd/neko-gravity",
+  "source_commit": "ed485276f7d83d71ee0ffd0d0ce90c39e14ef0bc",
+  "checked": "2026-12-25",
+  "license": "MIT",
+  "credit": "NekoGravity Contributors / zavierd",
+  "files": [
+    {
+      "path": "catgirls-cast.png",
+      "source_path": "docs/screenshots/catgirls-cast.png",
+      "bytes": 1511800,
+      "git_blob_sha1": "c35dbfdcd6c16683e079a3ee4866ca4ef59184de",
+      "modification": "none"
+    },
+    {
+      "path": "themes-showcase.png",
+      "source_path": "docs/screenshots/themes-showcase.png",
+      "bytes": 1365632,
+      "git_blob_sha1": "c28cc912c125cff4d8ecbe6c821d7486d1801a23",
+      "modification": "none"
+    }
+  ]
+}

@@ -15,6 +15,8 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 | [圣诞限定与新版立绘](assets/fuzhu-ai-chan/7615428/README.md) | @甶丶 六张节日皮肤，Kling、ACE Music、Flux 新人，以及更新的原创和差分图。34 张 PNG 原样存档 |
 | [鲸歌：跨圈传播](research/2026-12-25/NEWS.md#鲸歌跨圈传播案例) | 《机动战队大作战》角色上线与大肥鱼的玩家联想 |
 | [可灵 4.5：AI 娘动作与日常短片](research/2026-12-25/NEWS.md#可灵-45-与-ai-娘动画) | 两条作者标明采用 4.5 的原投稿入口，区分制作模型与剧情角色 |
+| [Antigravity 猫娘主题](research/2026-12-25/NEWS.md#antigravity-猫娘主题) | 官方开放主题；员工个人接梗与社区复刻，另有 [NekoGravity 八款图鉴](assets/neko-gravity/ed48527/README.md) |
+| [圣诞赠额](research/2026-12-25/NEWS.md#圣诞赠额与哈基米新梗) · [Claude 金毛](research/2026-12-25/NEWS.md#claude-金毛比喻) · [千问大小姐 App](research/2026-12-25/NEWS.md#千问大小姐正式入驻-app) | 额度梗、访谈比喻、社区形象正式入驻产品的不同证据 |
 | [本期来源台账](research/2026-12-25/SOURCE_LEDGER.md) | 逐条出处、读取范围与许可 |
 
 | Muse 圣夜礼单大审官 | MiMo 拆封惊喜礼盒 | Flux 雪夜流影快门 |
