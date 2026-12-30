@@ -1,5 +1,7 @@
 # Gemini · 猫系形象
 
+**12 月 30 日增补：** [失窃事件的偷猫、偷家、被迫开源接梗与三位独立作者作品](../research/2026-12-30/NEWS.md)。Google 确认氢基米／碳基米代码被未授权复制，未确认权重；二创常用猫娘遇到新闻的反差，仍非统一剧情。另核实 ZipZipPipe [12-23 圣诞 Gemini](https://t.bilibili.com/1285013030555353095)与[12-26 回顾初设](https://t.bilibili.com/1285835473846009864)，两张对应原图与指纹在[新稿图录](../assets/zipzippipe/2026-12-30/README.md)，不替换基准与 Gemini 4 各型号。
+
 **12 月 25 日增补：** [Antigravity 猫娘主题与员工个人参与](../research/2026-12-25/NEWS.md#antigravity-猫娘主题)；[八套 NekoGravity 主题图鉴](../assets/neko-gravity/ed48527/README.md)；[圣诞额外重置](../research/2026-12-25/NEWS.md#圣诞赠额与哈基米新梗)。官方支持自定义主题，部分 Google 工程／研究人员个人接梗，不等于官方确定 Gemini 角色形象。不同作者的猫娘主题与 ZipZipPipe 原设分别使用。
 
 @甶丶 12 月下旬更新：[十四档及新款衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#gemini)，原角色设计仍署 ZipZipPipe，非原作者正式更新。

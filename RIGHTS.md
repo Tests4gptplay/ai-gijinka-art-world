@@ -1,5 +1,11 @@
 # 许可证与作者署名
 
+## 12 月 30 日来源与许可增补
+
+- **ZipZipPipe 可灵娘：** [12-27 原动态](https://t.bilibili.com/1286388764402253833)置顶作者评论提供完整设定自取。本库只收[署名技术预览](assets/zipzippipe/2026-12-30/README.md)，即完整设定等比缩小后的非商业图鉴参考，另链作者原件；不宣称标准公共许可证、不授予商业或后续转载权。其他 7 张新稿／回顾稿的逐图转载许可未确认，均为原帖及原件链接；[指纹清单](assets/zipzippipe/2026-12-30/manifest.json)。@甶丶 版可灵娘独立署名、各按原许可。
+- **上善无形／ZipZipPipe 大肥鱼声明：** [12-22 ZipZipPipe](https://t.bilibili.com/1284684173523550211)和[12-27 转发上善无形声明](https://t.bilibili.com/1286521435992358912)确认其鲸鱼娘／大肥鱼按 CC BY-NC-SA 4.0，无商业使用授权。两位作者将一般个人非商业二创中的常规平台激励、个人激励、流量分成与商业利用区分；此说明不授权出售商品、联名、广告、付费内容、带货或其他商业获利，不改变原协议和双重署名链。不得以此替特定第三方宣告侵权。
+- Gemini 失窃相关三条 B 站作品、ZipZipPipe 可灵 4.5 视频与公开讨论均仅记原帖链接和事实摘要，不复制视频、截图、音轨，亦不传播所谓失窃文件、未经证实的指控。
+
 ## 12 月 25 日新增素材
 
 - [NekoGravity 图鉴](assets/neko-gravity/ed48527/README.md)：作者 zavierd／NekoGravity Contributors 明确以 MIT 发布项目、代码及原画，主题图鉴注明 MIT；两张原 PNG 原样收录，保留[完整 MIT 许可及版权声明](assets/neko-gravity/ed48527/LICENSE)和[指纹清单](assets/neko-gravity/ed48527/manifest.json)，不改为本库的 NC-SA。Orange Orca 的主题配置与 SVG 动画 MIT，原画和壁纸按作者 README 标为 CC BY-NC-SA 4.0、个人主题使用；仅链接，不复制。Zane 复刻及极其猫项目亦只记作品链接；Google 员工演示、Qwen App、Claude 访谈及其他帖子不复制图像或视频。

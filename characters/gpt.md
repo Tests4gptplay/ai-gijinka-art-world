@@ -1,5 +1,7 @@
 # GPT / ChatGPT · 白龙形象
 
+**ZipZipPipe 12 月新稿：** [GPT 6.3 Astra（12-19）](https://t.bilibili.com/1283482647835705344)为白绿金长袍与星轨、白龙造型；[圣诞GPT娘（12-22）](https://t.bilibili.com/1284605992212889618)为红白节日长裙，保留白龙角、翼、鳞尾。原图链接及指纹见[年末图录](../assets/zipzippipe/2026-12-30/README.md)，与 @甶丶 差分分别记录。
+
 @甶丶 12 月下旬更新：[五档衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#gpt)，原角色设计仍署 ZipZipPipe，非原作者正式更新。[可灵 4.5 新作](../research/2026-12-25/NEWS.md#可灵-45-与-ai-娘动画)。
 
 12 月话题：[有玩家分享了先认同再绕回去争辩的接梗例子](../research/2026-12-15/NEWS.md#gpt-接梗时反复让步)。

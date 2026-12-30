@@ -2,13 +2,27 @@
 
 AI 娘二创视觉设定、社区印象与创作参考资料库。
 
-**建立：2026-10-18｜最近更新：2026-12-25｜14 位模型拟人角色资料＋独立原创人物区**
+**建立：2026-10-18｜最近更新：2026-12-30｜14 位基准角色资料＋可灵娘等独立人物区**
 
 **许可证：[CC BY-NC-SA 4.0](LICENSE)**（署名、非商业性使用、相同方式共享）。作者与素材来源见 [RIGHTS.md](RIGHTS.md)。
 
 本库整理 AI 娘社区实际流通的称呼、梗、人物印象，以及不同作者的造型和作品。ZipZipPipe 的公开作品是部分角色的选用参考；[11 月 30 日官方采用、独立作者与社区母题](research/2026-11-30/COMMUNITY_BRANCHES.md)和[此前收录的独立设计、桌宠及海外创作](research/2026-11-22/COMMUNITY_BRANCHES.md)按各自出处记录，不需要与同一套立绘相符。角色和故事不按厂商官方与否裁定，也不拼成唯一正史。
 
-## 最新增补（2026-12-25）
+## 最新增补（2026-12-30）
+
+| 主题 | 直接看作品与资料 |
+|---|---|
+| [Gemini 失窃事件的二创接梗](research/2026-12-30/NEWS.md#gemini-失窃事件的二创转译) | 偷猫、偷家、被迫开源，三条独立作品入口与跨平台文字证据；权重是否外泄未获证实 |
+| [ZipZipPipe 新设：可灵娘](characters/kling.md) | 黑绿胶片巨剪形象、原帖、完整三视图／表情／道具资料，与 @甶丶 独立设计对照 |
+| [ZipZipPipe 年末新画](assets/zipzippipe/2026-12-30/README.md) | Gemini 初设、GPT／Gemini／Claude 圣诞图、Astra 与 6.5 万粉贺图，八张图的原帖、原件与指纹 |
+| [大肥鱼授权新说明](RIGHTS.md#12-月-30-日来源与许可增补) | 12-22 ZipZipPipe、12-27 上善无形转发，区分个人非商业二创常规平台激励和商业授权 |
+| [完整来源台账](research/2026-12-30/SOURCE_LEDGER.md) | 对应原帖、日期、读取范围与许可 |
+
+[![ZipZipPipe 可灵娘全套设定预览](assets/zipzippipe/2026-12-30/kling-reference-preview.jpg)](characters/kling.md)
+
+原作者 ZipZipPipe，点击进入可灵娘档案及 8192×6656 完整原件。图鉴预览由作者公开自取设定等比缩小，不作官方形象或商用授权。
+
+## 圣诞增补（2026-12-25）
 
 | 主题 | 直接看作品与资料 |
 |---|---|
@@ -66,7 +80,7 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 | 查看已收录的角色歌曲 | [DeepSeek《Let Me Go》](characters/deepseek/music/Let-Me-Go-大肥鱼摸鱼歌.md) · [GPT《您的账号没有降智》](characters/gpt/music/风霜秋雨-您的账号没有降智.md) · [Claude《您的账号已被封禁》](characters/claude/music/风霜秋雨-您的账号已被封禁.md) |
 | 画得像所选角色，不串色串设定 | [视觉基准与错画对照](VISUAL_REFERENCE_NOTES.md) · [换装、工具娘与透明素材](research/2026-11-22/VISUAL_ADDENDUM.md) · [美术语言](ART_DIRECTION.md) |
 | 从立绘制作有真实动作的角色 | [桌宠动作资料说明](ANIMATION_REFERENCE.md) · [创作前核对](GENERATION_CHECKLIST.md) |
-| 查某条结论从哪里来 | [2026-12-25 来源台账](research/2026-12-25/SOURCE_LEDGER.md) · [2026-12-15 来源台账](research/2026-12-15/SOURCE_LEDGER.md) · [2026-11-30 来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
+| 查某条结论从哪里来 | [2026-12-30 来源台账](research/2026-12-30/SOURCE_LEDGER.md) · [2026-12-25 来源台账](research/2026-12-25/SOURCE_LEDGER.md) · [2026-12-15 来源台账](research/2026-12-15/SOURCE_LEDGER.md) · [2026-11-30 来源台账](research/2026-11-30/SOURCE_LEDGER.md) · [2026-10-27 增量台账](research/2026-10-27/SOURCE_LEDGER.md) · [2026-10-24 来源台账](research/2026-10-24/SOURCE_LEDGER.md) · [视频核对记录](research/2026-10-24/VIDEO_REVIEW.md) · [较早来源](SOURCES.md) |
 | 查梗背后的公司、营销与用户实践 | [真实组织与模型／产品对照、六组梗的现实来源链](research/2026-10-31/REAL_WORLD_MEME_ORIGINS.md) |
 | 查「XX 在运营」账号、评论区鱼灾与养鱼玩法 | [AI 娘账号自主运营与 B 站鱼灾专题](research/2026-11-07/AI_ACCOUNT_WAVE.md) |
 | 查 11 月新梗与称呼 | [中文社区增补](research/2026-11-07/CHINESE_COMMUNITY_ADDENDUM.md) |
@@ -78,6 +92,8 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 **视频制作方法：** [高品质 AI 辅助视频与 MV 制作方案库](video-production/README.md)保留现有制作路线、案例和待实验方案；资料收录不表示相关路线都已完成成片验收。
 
 ## 近期更新
+
+2026-12-30 年末增补：[Gemini 失窃相关接梗与独立二创](research/2026-12-30/NEWS.md)、[ZipZipPipe 可灵娘档案](characters/kling.md)与[八张新稿／回顾稿索引](assets/zipzippipe/2026-12-30/README.md)；另补大肥鱼两份近期授权声明。
 
 2026-12-25 圣诞增补：[六张限定皮肤及 34 张新增原图](assets/fuzhu-ai-chan/7615428/README.md)；[鲸歌的玩家联想与可灵 4.5 原投稿](research/2026-12-25/NEWS.md)；[来源台账](research/2026-12-25/SOURCE_LEDGER.md)。
 
@@ -111,10 +127,14 @@ AI 娘二创视觉设定、社区印象与创作参考资料库。
 
 ## 图像与来源
 
-本库现有 **56 张可直接浏览的本地图像**，按来源分别维护清单：
+本库现有 **123 张可直接浏览的本地图像**，按来源分别维护清单：
 
 | 集合 | 本地图像 | 内容 | 入口 |
 |---|---:|---|---|
+| ZipZipPipe 可灵完整设定 | 1 | 作者公开自取的完整设定技术预览 | [年末图录](assets/zipzippipe/2026-12-30/README.md) · [清单](assets/zipzippipe/2026-12-30/manifest.json) |
+| NekoGravity | 2 | 八主题与角色图鉴原 PNG | [图库](assets/neko-gravity/ed48527/README.md) |
+| @甶丶 圣诞及 12 月下旬 | 34 | 原 PNG | [图库](assets/fuzhu-ai-chan/7615428/README.md) |
+| @甶丶 12 月增补 | 30 | 原 PNG | [图库](assets/fuzhu-ai-chan/da7a03e/README.md) |
 | ZipZipPipe／既有参考 | 15 | 12 张技术预览 + 3 张 DeepSeek 长短裙参考 | [素材说明](assets/README.md#既有技术预览) · [主清单](assets/manifest.json) |
 | Culaccino 九角色 | 19 | 九名角色的完整 PNG 设计图 | [图库](assets/culaccino/2026-11-27-ai-gijinka-designs/README.md) · [逐文件 SHA-256](assets/culaccino/2026-11-27-ai-gijinka-designs/manifest.json) |
 | @甶丶角色库 | 22 | 15 位原创角色双形态网页预览 + 7 个衍生家族对比预览 | [图库](assets/fuzhu-ai-chan/9923dd5/README.md) · [源文件与预览 SHA-256](assets/fuzhu-ai-chan/9923dd5/manifest.json) |
@@ -133,7 +153,7 @@ Pixiv p10 曾被第三方索引标成 Gemini 变体；现已与作者《AI娘第
 | 视频九人展示 | 已观察指定时间样本，记录画面信息；未声称逐帧审看全部视频 |
 | 常见称呼与梗 | 保留代表原帖、作者、日期和实际读取范围；转贴不算独立创作 |
 | 统一性格与固定关系 | 许多人物证据不足，明确留空，不用单篇私设填满 |
-| 图片资料 | 本地共 56 张：15 张既有参考、19 张 Culaccino 完整设计图、22 张 @甶丶网页预览；各集合有独立清单和指纹 |
+| 图片资料 | 本地共 123 张：原有 122 张、ZipZipPipe 可灵设定预览 1 张；附新画原件链接，各集合有独立清单和指纹 |
 | 动画 | 已整理动作与衔接参考；没有把单张立绘、表情拼图当作完整动画 |
 | AI 娘自主运营账号与评论区 Agent | 记录账号自述、页面文字与第三方工具入口；账号行为不当作角色设定；部分链接、授权与平台规则未核 |
 | 原创人物 | 保留独立创作记录，不反向当作社区原作证据 |

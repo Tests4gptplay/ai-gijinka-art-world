@@ -1,5 +1,7 @@
 # AI 娘视觉图鉴：14 位人物的定位与区别
 
+**年末新增视觉分支：** [Kling 可灵娘](characters/kling.md)为 ZipZipPipe 黑绿胶片巨剪角色，作者公开完整设定含 T 姿势、三视图、表情、道具；图鉴与原件见[年末图录](assets/zipzippipe/2026-12-30/README.md)。同批有 ZipZipPipe Gemini 初设、圣诞三款、GPT 6.3 Astra 及贺图。与既有 14 位基准及 @甶丶 独立设计分别使用。
+
 **12 月图版补充：** [MiniMax M4](research/2026-12-15/MINIMAX.md)把章鱼触须做成外套下摆；@甶丶 的六条触手则从腰后伸出。以下表格仍用早期制片装作基准。另见[GLM、Kimi 等差分和新增角色图集](assets/fuzhu-ai-chan/da7a03e/README.md)。
 
 更新：2026-10-24。完整资料见 [人物目录](characters/README.md)；出处编号见 [本轮来源台账](research/2026-10-24/SOURCE_LEDGER.md)。本表选定可追溯的视觉版本，不宣称每位人物在全网只有这一种画法。

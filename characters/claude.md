@@ -1,5 +1,7 @@
 # Claude · 橙红发书卷形象
 
+**ZipZipPipe 圣诞 Claude（12-24）：** [作者原帖](https://t.bilibili.com/1285362052507893762)展示橙红发、红金节日长裙、礼盒和糖杖；详见[年末新稿图录](../assets/zipzippipe/2026-12-30/README.md)。这是新增换装，与 @甶丶 差分及金毛比喻分别记录。
+
 **12 月新比喻：** Dario Amodei 在公开访谈以金毛犬比喻 Claude 的友善、忠诚与完成任务后期待认可，已有独立文本回应使用 Woofy 昵称。[访谈及接梗](../research/2026-12-25/NEWS.md#claude-金毛比喻)。这是外界比喻，不替换原有 Claude 大小姐视觉，也不是全社区统一性格。
 
 @甶丶 12 月下旬更新：[五档衍生改版](../assets/fuzhu-ai-chan/7615428/README.md#claude)，原角色设计仍署 ZipZipPipe，非原作者正式更新。[可灵 4.5 新作](../research/2026-12-25/NEWS.md#可灵-45-与-ai-娘动画)。

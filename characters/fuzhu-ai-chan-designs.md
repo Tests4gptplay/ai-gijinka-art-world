@@ -1,5 +1,7 @@
 # @甶丶 AI 娘角色库人物索引
 
+**可灵娘作者分支：** [ZipZipPipe 12-27 新设及 @甶丶 两版对照](kling.md)，两位作者在同名产品上分别创作；不将彼此设计混作同一原图或衍生差分。
+
 **12 月 25 日增补：** [v1.57 固定版本](../assets/fuzhu-ai-chan/7615428/README.md)包含 26 位原创角色及 9 个衍生家族；新设圣诞特辑四位角色六款立绘。新增 [可灵、ACE Music 与 Flux](../assets/fuzhu-ai-chan/7615428/README.md#三位新增原创角色)，以及混元、LongCat、Muse 和六个新版差分家族。旧版本保留在下方。
 
 **12 月 15 日增补：[23 位原创角色、8 个衍生家族的固定版本与 30 张新增图片](../assets/fuzhu-ai-chan/da7a03e/README.md)**。新增 Mercury、Amazon Ergo、HappyWan、MiniCPM、Qoder、南北阁、Hermes 和 Nano Banana，另有 MiniMax 群聊表情、MOSS 征集稿和 GLM、Kimi、Gemini、GPT 差分。下文保留 9923dd5 版。

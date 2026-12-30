@@ -1,6 +1,8 @@
 # 原帖、核验链接与来源优先级
 
-最新：[2026-12-25 来源台账](research/2026-12-25/SOURCE_LEDGER.md)，包含游戏公告与作品联想、@甶丶 圣诞皮肤及新图、可灵 4.5 发布与两条原投稿，以及 Antigravity 主题、员工个人参与、主题项目、圣诞赠额、Claude 金毛比喻和千问 App 主题（X08–X17）。
+最新：[2026-12-30 来源台账](research/2026-12-30/SOURCE_LEDGER.md)（Y01–Y15）：Google 与 Alphabet 原文、Gemini 失窃的实际文字接梗及三条 B 站作品、ZipZipPipe 可灵娘等新稿、近期大肥鱼授权声明。配图源文件指纹及权益状态见[新稿清单](assets/zipzippipe/2026-12-30/manifest.json)。
+
+上期：[2026-12-25 来源台账](research/2026-12-25/SOURCE_LEDGER.md)，包含游戏公告与作品联想、@甶丶 圣诞皮肤及新图、可灵 4.5 发布与两条原投稿，以及 Antigravity 主题、员工个人参与、主题项目、圣诞赠额、Claude 金毛比喻和千问 App 主题（X08–X17）。
 
 [12 月新闻与社区讨论原帖](research/2026-12-15/NEWS.md)：MiniMax、DeepSeek、智谱、GPT 和 Gemini。
 
